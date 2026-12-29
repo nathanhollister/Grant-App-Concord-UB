@@ -24,3 +24,13 @@
   .preview .table-wrap { max-height: none; }
   .preview th, .preview td, .preview .long, .preview tr th:first-child { min-width: 0; position: static; }
 }
+
+.preview .preview-controls { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; padding-bottom:18px; }
+.preview .file-picker { flex:1 1 250px; max-width:520px; }
+.preview .file-picker label { display:block; margin-bottom:6px; font-weight:700; }
+.preview select { display:block; width:100%; background:#fff; padding:10px 12px; border:1px solid var(--line); border-radius:5px; color:var(--ink); font:inherit; min-height:43px; }
+.preview select:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+.preview .preview-controls .button { margin:0; white-space:nowrap; }
+.preview #table-title { margin:0 0 9px; }
+.preview .preview-controls[hidden] { display:none; }
+@media print { .preview .preview-controls { display:none; } }

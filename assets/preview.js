@@ -70,32 +70,54 @@ function makeTable(title, headings, rows) {
   return table;
 }
 
+// Only the published dropdown values can be loaded from the local data directory.
+const select = document.getElementById('file');
+const controls = document.getElementById('preview-controls');
+const info = document.getElementById('file-info');
+const view = document.getElementById('preview');
+const save = document.getElementById('save-file');
+const fallback = document.getElementById('all-files');
+const valid = new Map(Array.from(select.options, opt => [opt.value, opt.textContent]));
+let loadVersion = 0;
+
 async function showFile() {
-  const file = new URLSearchParams(location.search).get('file');
-  const options = document.getElementById('all-files');
-  const info = document.getElementById('file-info');
-  // Only the site's listed CSVs can be fetched. Never fetch the query string itself.
-  const entry = Array.from(options.querySelectorAll('a')).find(a => a.getAttribute('href') === 'data/' + file);
-  if (!entry) return;
-  const name = entry.textContent.replace(/ \(CSV\)$/, '');
+  const file = select.value;
+  if (!valid.has(file)) return;
+  const name = valid.get(file), version = ++loadVersion;
   document.title = name + ' | Concord UB Grant Research';
   document.getElementById('table-title').textContent = name;
-  const save = document.getElementById('save-file');
-  save.href = entry.href;
-  save.hidden = false;
-  options.hidden = true;
+  save.href = 'data/' + file;
+  save.download = file;
+  fallback.hidden = true;
+  view.hidden = true;
+  view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const result = await fetch(entry.href);
-    if (!result.ok) throw new Error('File unavailable');
-    const [head, ...rows] = parseCSV(await result.text());
-    const view = document.getElementById('preview');
-    view.append(makeTable(name, head, rows));
+    const response = await fetch('data/' + file);
+    if (!response.ok) throw new Error('File unavailable');
+    const [head, ...rows] = parseCSV(await response.text());
+    if (version !== loadVersion) return;
+    view.replaceChildren(makeTable(name, head, rows));
+    view.scrollTop = view.scrollLeft = 0;
     view.hidden = false;
     info.textContent = file + ' · ' + rows.length + ' rows · ' + head.length + ' columns. Scroll across to see all columns.';
   } catch {
+    if (version !== loadVersion) return;
     info.textContent = 'The preview could not load. Use Download CSV to open the file in Excel.';
-    options.hidden = false;
+    fallback.hidden = false;
   }
 }
-showFile();
+function selectFromURL() {
+  const initial = new URLSearchParams(location.search).get('file');
+  select.value = valid.has(initial) ? initial : select.options[0].value;
+  showFile();
+}
+controls.hidden = false;
+select.addEventListener('change', () => {
+  const url = new URL(location.href);
+  url.searchParams.set('file', select.value);
+  history.replaceState(null, '', url);
+  showFile();
+});
+window.addEventListener('popstate', selectFromURL);
+selectFromURL();
