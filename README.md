@@ -19,4 +19,4 @@ Concord describes service across five counties. The FY 2025 federal award list i
 
 ## Maintenance
 
-The four HTML pages and CSVs are static. Update related tables, charts, notes, downloads and source URLs together. Check the application notice for amendments before changing the deadline or profile instructions. Keep participant information, completed templates and internal award records outside this public repository.
+The four research pages and the CSV preview are hosted as static files. Source links and table previews open in a new tab. Navigation within the site stays in the current tab. The preview reads the same CSVs available for download. Register any new CSV in the file list on the preview page. Use the Concord Statcounter project on each page. Update related tables, charts, notes, downloads and source URLs together. Check the application notice for amendments before changing the deadline or profile instructions. Keep participant information, completed templates and internal award records outside this public repository.
