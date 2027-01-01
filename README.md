@@ -19,4 +19,10 @@ Concord describes service across five counties. The FY 2025 federal award list i
 
 ## Maintenance
 
-The four research pages and the CSV preview are hosted as static files. Source links and table previews open in a new tab. Navigation within the site stays in the current tab. The preview reads the same CSVs available for download. Register any new CSV in the file list on the preview page. Use the Concord Statcounter project on each page. Update related tables, charts, notes, downloads and source URLs together. Check the application notice for amendments before changing the deadline or profile instructions. Keep participant information, completed templates and internal award records outside this public repository.
+The research pages and the CSV preview are hosted as static files. Source links and table previews open in a new tab. Navigation within the site stays in the current tab. The preview reads the same CSVs available for download. Register any new CSV in the file list on the preview page. Use the Concord Statcounter project on each page. Update related tables, charts, notes, downloads and source URLs together. Check the application notice for amendments before changing the deadline or profile instructions. Keep participant information, completed templates and internal award records outside this public repository.
+
+## Census references
+
+[View Census tables](census.html) · [Change log](CHANGELOG.md)
+
+The 2024 district baseline remains in the original county download. The Census page compares both 2024 and 2025. It displays the ACS figures without scripts or Census.gov requests. Each district CSV and TXT file contains the complete 55-district state series. Update the page, ACS file, district files, source catalogue, register and preview links together when changing the data. Keep original Census URLs in the CSVs and in the expandable citations.

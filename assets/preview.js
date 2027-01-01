@@ -29,6 +29,24 @@ function parseCSV(text) {
   return rows;
 }
 
+// The downloaded CSV preserves the original citation. Only the preview uses local tables.
+function censusReference(url) {
+  if (!/(^|\.)census\.gov$/i.test(url.hostname)) return null;
+  const path = url.pathname.toLowerCase();
+  if (path.includes('/saipe/')) return ['districts', 'District poverty'];
+  if (path.includes('/quickfacts/')) {
+    const place = path.split('/').find(part => /^(us|wv|[a-z]+countywestvirginia)$/.test(part));
+    if (!place) return ['households', 'Household data'];
+    const area = place === 'wv' ? 'west-virginia' : place === 'us' ? 'united-states' :
+      place.replace(/countywestvirginia$/, '');
+    return ['households-' + area, 'Household data'];
+  }
+  if (path.includes('.s1501')) return ['education', 'Adult education'];
+  if (path.includes('.s1702')) return ['family', 'Family poverty'];
+  if (path.includes('.b19113') || path.includes('.s1901')) return ['family', 'Family income'];
+  return ['main', 'Census tables'];
+}
+
 function makeTable(title, headings, rows) {
   const table = document.createElement('table');
   const caption = table.createCaption();
@@ -53,12 +71,13 @@ function makeTable(title, headings, rows) {
       if (/^https:\/\/[^\s]+$/i.test(value)) {
         const url = new URL(value);
         const link = document.createElement('a');
-        link.href = url.href;
+        const topic = censusReference(url);
+        link.href = topic ? 'census.html#' + topic[0] : url.href;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
         link.setAttribute('aria-describedby', 'new-tab-note');
-        link.textContent = url.hostname.replace(/^www\./, '');
-        link.title = value;
+        link.textContent = topic ? topic[1] + ' ↗' : url.hostname.replace(/^www\./, '');
+        link.title = topic ? 'View local Census table and original citation' : value;
         cell.append(link);
       } else {
         cell.textContent = value;
@@ -93,7 +112,7 @@ async function showFile() {
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file);
+    const response = await fetch('data/' + file + '?v=20270101-census1');
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;
