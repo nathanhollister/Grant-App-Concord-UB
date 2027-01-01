@@ -2,6 +2,15 @@
 
 ## 2027-01-01
 
+### Director home and evidence review
+
+- Added a director home, full Overview, county filter and linked school comparison for the ten Concord high schools.
+- Updated the home, overview, Need table and county CSV to the 2025 Census SAIPE district estimates. The five districts have 4,455 children in families in poverty out of 18,924 ages 5–17 (23.54%). The Census page retains 2024 for comparison.
+- Checked 2020–24 ACS and the 2025 graduation cohorts, district dropout and staffing. Matched 2023–25 WVHEPC summer/fall figures and kept the earlier booklet separate.
+- Added the WVDE 2025–26 headcounts and federal 2023–24 counselor FTE as dated comparisons. Confirm current high school assignments locally.
+- Named agencies, reports, local records and download topics across pages and CSV previews.
+
+
 ### Source link review
 
 - Checked 56 distinct non-Census destinations, including links in published downloads. 39 returned a usable page, file or interactive application on the initial check. 11 needed a local alternative, including 6 that returned a browser check. The remaining 6 received replacement links or an archived record.

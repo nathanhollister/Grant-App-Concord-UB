@@ -1,4 +1,110 @@
 'use strict';
+const sourceTitles = {
+  "https://hdpulse.nimhd.nih.gov/data-portal/social/table?demo=00010&demo_options=income_3&function=getTable&path=social&race=00&race_options=race_9_old_DNA_APM&sex=0&sex_options=sexboth_1&socialtopic=030&socialtopic_options=social_6&statefips=54&statefips_options=area_states": "NIH HDPulse · median family income",
+  "https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54": "NIH HDPulse · family poverty",
+  "https://hdpulse.nimhd.nih.gov/data-portal/_social/income/table?demo=00011&statefips=54": "NIH HDPulse · median household income",
+  "https://www.census.gov/quickfacts/greenbriercountywestvirginia": "Census QuickFacts · local demographics",
+  "https://data.census.gov/table/ACSDT5Y2024.B19113?g=040XX00US54_050XX00US54025,54047,54055,54063,54089": "Census ACS B19113 · median family income",
+  "https://www.census.gov/quickfacts/mcdowellcountywestvirginia": "Census QuickFacts · local demographics",
+  "https://www.census.gov/quickfacts/mercercountywestvirginia": "Census QuickFacts · local demographics",
+  "https://www.census.gov/quickfacts/monroecountywestvirginia": "Census QuickFacts · local demographics",
+  "https://www.census.gov/quickfacts/summerscountywestvirginia": "Census QuickFacts · local demographics",
+  "https://www.census.gov/quickfacts/wv": "Census QuickFacts · local demographics",
+  "https://www.census.gov/quickfacts/fact/table/US/SBO020222": "Census QuickFacts · local demographics",
+  "https://www.ed.gov/media/document/ubfinal2025-113011.pdf#page=31": "U.S. Education Department · FY 2025 UB awards (PDF), p. 31",
+  "https://www.usaspending.gov/award/ASST_NON_P047A220586_091/": "USAspending · Concord award P047A220586",
+  "https://www.highergov.com/awardee/concord-university-10524174/": "HigherGov · Concord project descriptions",
+  "https://www.usaspending.gov/award/ASST_NON_P047A220587_091/": "USAspending · Concord award P047A220587",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=47": "WVHEPC · 2019–23 college-going booklet (PDF), p. 47",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=49": "WVHEPC · 2019–23 college-going booklet (PDF), p. 49",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=121": "WVHEPC · 2019–23 college-going booklet (PDF), p. 121",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=123": "WVHEPC · 2019–23 college-going booklet (PDF), p. 123",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=125": "WVHEPC · 2019–23 college-going booklet (PDF), p. 125",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=127": "WVHEPC · 2019–23 college-going booklet (PDF), p. 127",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=129": "WVHEPC · 2019–23 college-going booklet (PDF), p. 129",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=131": "WVHEPC · 2019–23 college-going booklet (PDF), p. 131",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=147": "WVHEPC · 2019–23 college-going booklet (PDF), p. 147",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf#page=189": "WVHEPC · 2019–23 college-going booklet (PDF), p. 189",
+  "https://www.wvhepc.edu/resources/data-and-publication-center/cgr/": "WVHEPC · College-Going Rate Explorer",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023": "WVHEPC · 2023 statewide college-going snapshot (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024": "WVHEPC · 2024 statewide college-going snapshot (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025": "WVHEPC · 2025 statewide college-going snapshot (PDF)",
+  "https://www2.census.gov/programs-surveys/saipe/datasets/2025/2025-school-districts/sd25-wv.txt": "Census SAIPE · 2025 WV district poverty (TXT)",
+  "https://zoomwv.k12.wv.us/Dashboard/dashboard/2145": "WVDE ZoomWV · annual dropout summary",
+  "https://zoomwv.k12.wv.us/Dashboard/dashboard/2111": "WVDE ZoomWV · graduation summary",
+  "https://wvde.us/media/9450/fte-counselors-25pdf#page=1": "WVDE · 2024–25 counselor staffing and ratios (PDF), p. 1",
+  "https://wvde.us/media/9450/fte-counselors-25pdf#page=2": "WVDE · 2024–25 counselor staffing and ratios (PDF), p. 2",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/a4944717-a5ee-4995-b90a-9ba58f7e2164/For_Publication_-_FY_2027_Upward_Bound_Application_Notice_and_Instructions.pdf#page=15": "U.S. Education Department · FY 2027 Upward Bound notice (PDF), p. 15",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/28c96b6c-d59f-405e-b65b-6ba993a7601d/2027_Upward_Bound_Program_Profile_Form.pdf#page=2": "U.S. Education Department · 2027 UB program profile (PDF), p. 2",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/28c96b6c-d59f-405e-b65b-6ba993a7601d/2027_Upward_Bound_Program_Profile_Form.pdf#page=3": "U.S. Education Department · 2027 UB program profile (PDF), p. 3",
+  "https://www2.census.gov/programs-surveys/saipe/datasets/2024/2024-school-districts/sd24-wv.txt": "Census SAIPE · 2024 WV district poverty (TXT)",
+  "https://static.k12.wv.us/zoomwv/data/SY26_Enrollment-and-SchoolComposition_Final.xlsx": "WVDE · 2025–26 enrollment and school composition (XLSX)",
+  "https://static.k12.wv.us/zoomwv/data/SY25_GraduationRates_Final.xlsx": "WVDE · 2025 four-year graduation rates (XLSX)",
+  "https://civilrightsdata.ed.gov/assets/ocr/docs/2023-24-crdc-data.zip": "Federal CRDC · 2023–24 public data (ZIP)",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540039000230": "NCES · Greenbrier East · 540039000230",
+  "https://zoomwv.k12.wv.us/Dashboard/dashboard/2056": "WVDE ZoomWV · headcount enrollment",
+  "https://gehs.greenbriercountyschools.org/page/main-department-page": "Greenbrier East · counseling department",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540039000232": "NCES · Greenbrier West · 540039000232",
+  "https://gwhs.greenbriercountyschools.org/staff": "Greenbrier West · staff directory, p. 1",
+  "https://gwhs.greenbriercountyschools.org/staff?page_no=2": "Greenbrier West · staff directory, p. 2",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540081001246": "NCES · Mount View · 540081001246",
+  "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/3156/Mcs/e458398e-e89e-436c-a592-fbd49f57b9a7/Course-of-Study-Documents-26-27.pdf?disposition=inline#page=17": "McDowell County Schools · 2026–27 course guide (PDF), p. 17",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540081001477": "NCES · River View · 540081001477",
+  "https://www.boe.mcdo.k12.wv.us/o/rvhs": "River View · school office",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000674": "NCES · Bluefield · 540084000674",
+  "https://www.boe.merc.k12.wv.us/o/bhs/staff": "Bluefield High · staff directory",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000697": "NCES · Montcalm · 540084000697",
+  "https://www.boe.merc.k12.wv.us/o/mhs/staff/?page_no=1": "Montcalm · staff directory",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000741": "NCES · PikeView · 540084000741",
+  "https://www.boe.merc.k12.wv.us/o/phs/live-feed/?page_no=54": "PikeView · school news, p. 54",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?DistrictID=5400840&ID=540084000701&SchoolPageNum=2&Search=1": "NCES · Princeton Senior · 540084000701",
+  "https://www.boe.merc.k12.wv.us/o/princetonsh": "Princeton Senior · school office",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540096000768": "NCES · James Monroe · 540096000768",
+  "https://boe.monroe.k12.wv.us/o/jms/staff/": "James Monroe · staff directory",
+  "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2987/Mcs/f0cfc58e-db07-4357-9049-cdc215f8fa41/Title-III-Contact-Information.pdf?disposition=inline#page=2": "Monroe County Schools · Title III contacts (PDF), p. 2",
+  "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?DistrictID=5401350&ID=540135001603&Search=1": "NCES · Summers County Comprehensive · 540135001603",
+  "https://www.scswv.us/o/scchs/staff?page_no=2": "Summers County Comprehensive · staff directory, p. 2",
+  "https://www.concord.edu/student-life/trio/upward-bound": "Concord University · Upward Bound program",
+  "https://wvtrio.org/wv-trio-programs/": "WV TRIO · program directory",
+  "https://www.concord.edu/wp-content/uploads/CUBbrochure2425.pdf#page=2": "Concord University · UB brochure (PDF), p. 2",
+  "https://www.ed.gov/media/document/fy-2024-ub-awards-109467.pdf#page=21": "U.S. Education Department · FY 2024 UB awards (PDF), p. 21",
+  "https://simpler.grants.gov/opportunity/a435c009-780a-4097-b2f3-e46127926b5a": "Simpler.Grants.gov · FY 2027 regular UB opportunity",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/a4944717-a5ee-4995-b90a-9ba58f7e2164/For_Publication_-_FY_2027_Upward_Bound_Application_Notice_and_Instructions.pdf#page=5": "U.S. Education Department · FY 2027 Upward Bound notice (PDF), p. 5",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/a4944717-a5ee-4995-b90a-9ba58f7e2164/For_Publication_-_FY_2027_Upward_Bound_Application_Notice_and_Instructions.pdf#page=20": "U.S. Education Department · FY 2027 Upward Bound notice (PDF), p. 20",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/a4944717-a5ee-4995-b90a-9ba58f7e2164/For_Publication_-_FY_2027_Upward_Bound_Application_Notice_and_Instructions.pdf#page=25": "U.S. Education Department · FY 2027 Upward Bound notice (PDF), p. 25",
+  "https://files.simpler.grants.gov/opportunities/a435c009-780a-4097-b2f3-e46127926b5a/attachments/28c96b6c-d59f-405e-b65b-6ba993a7601d/2027_Upward_Bound_Program_Profile_Form.pdf#page=1": "U.S. Education Department · 2027 UB program profile (PDF), p. 1",
+  "https://www.census.gov/data/datasets/2024/demo/saipe/2024-school-districts.html": "Census SAIPE · district estimates and methodology",
+  "https://data.census.gov/table/ACSST5Y2024.S1702?g=040XX00US54_050XX00US54025,54047,54055,54063,54089": "Census ACS S1702 · family poverty",
+  "https://data.census.gov/table/ACSST5Y2024.S1901?g=040XX00US54_050XX00US54025,54047,54055,54063,54089": "Census Bureau · population and geography",
+  "https://fred.stlouisfed.org/release/tables?eid=397857&rid=330": "FRED · ACS high school attainment, age 25+",
+  "https://fred.stlouisfed.org/release/tables?eid=394536&rid=330": "FRED · ACS bachelor’s attainment, age 25+",
+  "https://wvde.us/data-school-improvement/education-data/how-make-zoomwv-data-requests": "WVDE · request ZoomWV data",
+  "https://zoomwv.k12.wv.us/Dashboard/dashboard/28230": "WVDE ZoomWV · end-of-year enrollment",
+  "https://www.wvhepc.edu/wp-content/uploads/2024/09/College_Going_Rate_Booklet_2024.pdf": "WVHEPC · 2019–23 college-going booklet (PDF)",
+  "https://www.wvhepc.edu/wp-content/uploads/2025/12/HEPC_EnrollmentReport_2025.pdf#page=5": "WVHEPC · fall 2025 enrollment report (PDF), p. 5",
+  "https://www.schoolcounselor.org/About-School-Counseling/School-Counselor-Roles-Ratios": "ASCA · recommended counselor ratio",
+  "https://civilrightsdata.ed.gov/": "U.S. Education Department · Civil Rights Data Collection",
+  "https://wvde.us/data-school-improvement/accountability/west-virginia-accountability-system": "WVDE · accountability and Balanced Scorecard",
+  "https://trio.ed.gov/Home/UBDocs": "Federal TRIO · Upward Bound APR documentation",
+  "https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-program-84047a": "U.S. Education Department · Regular Upward Bound",
+  "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-VI/part-645": "eCFR · 34 CFR Part 645, Upward Bound",
+  "https://www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-program/frequently-asked-questions-upward-bound-program-84047a": "U.S. Education Department · Upward Bound FAQs",
+  "https://www.concord.edu/wp-content/uploads/CU26139_Brand-Guideline-Document-R3.pdf": "Concord University · brand guidelines (PDF)"
+};
+// Keep each local fallback and its original provider identifiable in the CSV preview.
+function describeSource(anchor, raw, heading, subject) {
+  const url = new URL(raw);
+  const address = raw.split('#')[0];
+  const label = sourceTitles[raw] || sourceTitles[address] || url.hostname.replace(/^www\./, '') + ' · ' + heading;
+  const place = anchor.getAttribute('href') || '';
+  const local = place.startsWith('source-access.html') || place.startsWith('census.html') || url.pathname.endsWith('source-access.html');
+  const text = label + (local ? ' (local)' : '');
+  anchor.textContent = text + (anchor.target === '_blank' ? ' ↗' : '');
+  anchor.title = (local ? 'Local record with original citation · ' : '') + label;
+  const context = [text, heading, subject].filter(t => t && !/^https?:/.test(t));
+  anchor.setAttribute('aria-label', Array.from(new Set(context)).join(' · '));
+}
+
 
 // Keep the original citation in each download and offer the local record in the preview.
 const accessLinks = {
@@ -105,6 +211,7 @@ function makeTable(title, headings, rows) {
             link.title = 'View the local entry and original source';
             link.setAttribute('aria-label', 'Local record and source for ' + headings[i] + ' (' + url.hostname + ')');
           }
+          describeSource(link,value,headings[i],values[0]);
           cell.append(link);
       } else {
         cell.textContent = value;
@@ -134,12 +241,13 @@ async function showFile() {
   document.getElementById('table-title').textContent = name;
   save.href = 'data/' + file;
   save.download = file;
+  save.textContent = 'Download ' + name.split(' (')[0] + ' (CSV)';
   fallback.hidden = true;
   view.hidden = true;
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file + '?v=20270101-links1');
+    const response = await fetch('data/' + file + '?v=20270101-director2');
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;
