@@ -1,5 +1,25 @@
 'use strict';
 
+// Keep the original citation in each download and offer the local record in the preview.
+const accessLinks = {
+  "boe.monroe.k12.wv.us/o/jms/staff/": "source-access.html#staff-540096000768",
+  "gwhs.greenbriercountyschools.org/staff": "source-access.html#staff-540039000232",
+  "gwhs.greenbriercountyschools.org/staff?page_no=2": "source-access.html#staff-540039000232",
+  "wvtrio.org/wv-trio-programs/": "source-access.html#schools",
+  "www.boe.merc.k12.wv.us/o/bhs/staff": "source-access.html#staff-540084000674",
+  "www.boe.merc.k12.wv.us/o/mhs/staff/?page_no=1": "source-access.html#staff-540084000697",
+  "www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-program-84047a": "source-access.html#ref-160",
+  "www.ed.gov/grants-and-programs/grants-higher-education/federal-trio-programs/upward-bound-program/frequently-asked-questions-upward-bound-program-84047a": "source-access.html#ref-161",
+  "www.ed.gov/media/document/fy-2024-ub-awards-109467.pdf": "source-access.html#awards",
+  "www.ed.gov/media/document/ubfinal2025-113011.pdf": "source-access.html#awards",
+  "www.scswv.us/o/scchs/staff?page_no=2": "source-access.html#staff-540135001603"
+};
+function sourceAccess(url) {
+  const key = url.host + url.pathname + url.search;
+  return accessLinks[key + url.hash] || accessLinks[key] || '';
+}
+
+
 // Preserve commas, doubled quotes, line breaks and empty cells, including trailing ones.
 function parseCSV(text) {
   const rows = [];
@@ -78,7 +98,14 @@ function makeTable(title, headings, rows) {
         link.setAttribute('aria-describedby', 'new-tab-note');
         link.textContent = topic ? topic[1] + ' ↗' : url.hostname.replace(/^www\./, '');
         link.title = topic ? 'View local Census table and original citation' : value;
-        cell.append(link);
+        const alternate = sourceAccess(url);
+          if (alternate) {
+            link.href = alternate;
+            link.textContent = 'Local record ↗';
+            link.title = 'View the local entry and original source';
+            link.setAttribute('aria-label', 'Local record and source for ' + headings[i] + ' (' + url.hostname + ')');
+          }
+          cell.append(link);
       } else {
         cell.textContent = value;
         if (/^-?\d+(\.\d+)?$/.test(value)) cell.className = 'num';
@@ -112,7 +139,7 @@ async function showFile() {
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file + '?v=20270101-census1');
+    const response = await fetch('data/' + file + '?v=20270101-links1');
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;
