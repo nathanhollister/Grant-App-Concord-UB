@@ -2,6 +2,13 @@
 
 ## 2027-01-01
 
+### School and district verification
+
+- [Compared attendance](data.html#verification) across 2024–25 and 2025–26 and checked grade-level enrollment and 2025 graduation counts against WVDE files.
+- Added 2025–26 district counselor FTE and ratios. Checked annual dropout for grades 7–12 in ZoomWV. School dropout rates and current grades 9–12 counselor FTE still require local records.
+- Published [school evidence](data/school-verification.csv) and [district evidence](data/district-verification.csv) with primary sources. Added both to the table viewer.
+- Matched both historical county groups to USAspending award descriptions. Identified the four Mercer schools that need an award-specific roster.
+
 ### Director home and evidence review
 
 - Added a director home, full Overview, county filter and linked school comparison for the ten Concord high schools.

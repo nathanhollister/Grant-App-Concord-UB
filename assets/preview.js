@@ -1,5 +1,12 @@
 'use strict';
 const sourceTitles = {
+  "https://wveis.k12.wv.us/essa/data/2026/essa_data_a.csv": "WVDE · 2025–26 attendance (CSV)",
+  "https://wveis.k12.wv.us/essa/data/2025/essa_data_a.csv": "WVDE · 2024–25 attendance (CSV)",
+  "https://wveis.k12.wv.us/essa/dashboard.html": "WVDE · Balanced Scorecard",
+  "https://wvde.us/media/9181/fte-counselors-26accxlsx": "WVDE · 2025–26 counselors and ratios (XLSX)",
+  "https://wvde.us/about-us/finance/school-finance/school-finance-data/2025-2026": "WVDE · 2025–26 school finance tables",
+  "https://eddataexpress.ed.gov/sites/default/files/2024-11/SY2223%20Chronic%20Absenteeism%20EDE%20110724.zip": "ED Data Express · 2022–23 chronic absence (ZIP)",
+  "https://eddataexpress.ed.gov/resources/reports-and-files/chronic-absenteeism-data": "ED Data Express · chronic absence files",
   "https://hdpulse.nimhd.nih.gov/data-portal/social/table?demo=00010&demo_options=income_3&function=getTable&path=social&race=00&race_options=race_9_old_DNA_APM&sex=0&sex_options=sexboth_1&socialtopic=030&socialtopic_options=social_6&statefips=54&statefips_options=area_states": "NIH HDPulse · median family income",
   "https://hdpulse.nimhd.nih.gov/data-portal/_social/poverty/table?demo=00007&statefips=54": "NIH HDPulse · family poverty",
   "https://hdpulse.nimhd.nih.gov/data-portal/_social/income/table?demo=00011&statefips=54": "NIH HDPulse · median household income",
@@ -247,7 +254,7 @@ async function showFile() {
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file + '?v=20270101-director2');
+    const response = await fetch('data/' + file + '?v=20270101-review4');
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;
