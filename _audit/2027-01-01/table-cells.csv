@@ -1,0 +1,793 @@
+﻿Site,Live page,Table,Data row,Column,Record (restored names where needed),Column heading,Published content or excerpt,Comparison value,Basis,Disposition
+Concord,budget.html,1,1,3,P047A220586,FY25 students,60,60,Local historical award counts,local
+Concord,budget.html,1,1,4,P047A220586,FY25 annual award,"$309,455",309455,USAspending modification 4,primary
+Concord,budget.html,1,1,5,P047A220586,FY25 cost / student,"$5,157.58",5157.58,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,1,6,P047A220586,FY27 ceiling at FY25 count,"$300,000",300000,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,1,7,P047A220586,Ceiling minus FY25 award,"−$9,455",-9455,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,1,8,P047A220586,Count to retain FY25 funding,62,62,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,2,3,P047A220587,FY25 students,90,90,Local historical award counts,local
+Concord,budget.html,1,2,4,P047A220587,FY25 annual award,"$483,978",483978,USAspending modification 4,primary
+Concord,budget.html,1,2,5,P047A220587,FY25 cost / student,"$5,377.53",5377.53,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,2,6,P047A220587,FY27 ceiling at FY25 count,"$450,000",450000,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,2,7,P047A220587,Ceiling minus FY25 award,"−$33,978",-33978,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,2,8,P047A220587,Count to retain FY25 funding,97,97,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,3,2,Both projects,County description,150,150,Local historical award counts,local
+Concord,budget.html,1,3,3,Both projects,FY25 students,"$793,433",793433,USAspending modification 4,primary
+Concord,budget.html,1,3,4,Both projects,FY25 annual award,"$5,289.55",5289.55,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,3,5,Both projects,FY25 cost / student,"$750,000",750000,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,3,6,Both projects,FY27 ceiling at FY25 count,"−$43,433",-43433,Historical counts and FY27 standard limits,calculated
+Concord,budget.html,1,3,7,Both projects,Ceiling minus FY25 award,159,159,Historical counts and FY27 standard limits,calculated
+Concord,census.html,1,1,2,Greenbrier,Median family income,"$66,967",66967,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,1,3,Greenbrier,Median household income,"$48,218",48218,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,1,4,Greenbrier,Families in poverty,"1,386",1386,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,1,5,Greenbrier,Family poverty rate,16.1%,16.1,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,2,2,McDowell,Median family income,"$39,955",39955,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,2,3,McDowell,Median household income,"$31,559",31559,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,2,4,McDowell,Families in poverty,"1,202",1202,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,2,5,McDowell,Family poverty rate,29.9%,29.9,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,3,2,Mercer,Median family income,"$71,953",71953,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,3,3,Mercer,Median household income,"$53,210",53210,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,3,4,Mercer,Families in poverty,"2,031",2031,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,3,5,Mercer,Family poverty rate,13.4%,13.4,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,4,2,Monroe,Median family income,"$71,952",71952,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,4,3,Monroe,Median household income,"$56,750",56750,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,4,4,Monroe,Families in poverty,252,252,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,4,5,Monroe,Family poverty rate,8.2%,8.2,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,5,2,Summers,Median family income,"$65,938",65938,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,5,3,Summers,Median household income,"$40,699",40699,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,5,4,Summers,Families in poverty,402,402,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,5,5,Summers,Family poverty rate,16.2%,16.2,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,6,2,West Virginia,Median family income,"$77,710",77710,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,6,3,West Virginia,Median household income,"$59,608",59608,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,6,4,West Virginia,Families in poverty,"54,881",54881,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,6,5,West Virginia,Family poverty rate,12.0%,12.0,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,7,2,United States,Median family income,"$99,999",99999,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,7,3,United States,Median household income,"$80,734",80734,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,7,4,United States,Families in poverty,"7,273,175",7273175,"ACS B19113, B19013, B17010",primary
+Concord,census.html,1,7,5,United States,Family poverty rate,8.8%,8.8,"ACS B19113, B19013, B17010",primary
+Concord,census.html,2,1,2,Greenbrier,High school or higher,87.3%,87.3,ACS B15003,primary
+Concord,census.html,2,1,3,Greenbrier,Below high school,12.7%,12.7,ACS B15003,primary
+Concord,census.html,2,1,4,Greenbrier,Bachelor’s degree or higher,22.2%,22.2,ACS B15003,primary
+Concord,census.html,2,2,2,McDowell,High school or higher,75.5%,75.5,ACS B15003,primary
+Concord,census.html,2,2,3,McDowell,Below high school,24.5%,24.5,ACS B15003,primary
+Concord,census.html,2,2,4,McDowell,Bachelor’s degree or higher,6.8%,6.8,ACS B15003,primary
+Concord,census.html,2,3,2,Mercer,High school or higher,88.6%,88.6,ACS B15003,primary
+Concord,census.html,2,3,3,Mercer,Below high school,11.4%,11.4,ACS B15003,primary
+Concord,census.html,2,3,4,Mercer,Bachelor’s degree or higher,22.9%,22.9,ACS B15003,primary
+Concord,census.html,2,4,2,Monroe,High school or higher,87.6%,87.6,ACS B15003,primary
+Concord,census.html,2,4,3,Monroe,Below high school,12.4%,12.4,ACS B15003,primary
+Concord,census.html,2,4,4,Monroe,Bachelor’s degree or higher,15.4%,15.4,ACS B15003,primary
+Concord,census.html,2,5,2,Summers,High school or higher,83.2%,83.2,ACS B15003,primary
+Concord,census.html,2,5,3,Summers,Below high school,16.8%,16.8,ACS B15003,primary
+Concord,census.html,2,5,4,Summers,Bachelor’s degree or higher,18.8%,18.8,ACS B15003,primary
+Concord,census.html,2,6,2,West Virginia,High school or higher,89.3%,89.3,ACS B15003,primary
+Concord,census.html,2,6,3,West Virginia,Below high school,10.7%,10.7,ACS B15003,primary
+Concord,census.html,2,6,4,West Virginia,Bachelor’s degree or higher,24.1%,24.1,ACS B15003,primary
+Concord,census.html,2,7,2,United States,High school or higher,89.6%,89.6,ACS B15003,primary
+Concord,census.html,2,7,3,United States,Below high school,10.4%,10.4,ACS B15003,primary
+Concord,census.html,2,7,4,United States,Bachelor’s degree or higher,35.7%,35.7,ACS B15003,primary
+Concord,census.html,3,1,2,Greenbrier,2025 in poverty / total,"901 / 4,447","901, 4447",Census SAIPE 2025,primary
+Concord,census.html,3,1,3,Greenbrier,2025 rate,20.26%,20.26,Census SAIPE 2025,primary
+Concord,census.html,3,1,4,Greenbrier,2024 in poverty / total,"865 / 4,645","865, 4645",Census SAIPE 2024,primary
+Concord,census.html,3,1,5,Greenbrier,2024 rate,18.62%,18.62,Census SAIPE 2024,primary
+Concord,census.html,3,2,2,McDowell,2025 in poverty / total,"770 / 2,270","770, 2270",Census SAIPE 2025,primary
+Concord,census.html,3,2,3,McDowell,2025 rate,33.92%,33.92,Census SAIPE 2025,primary
+Concord,census.html,3,2,4,McDowell,2024 in poverty / total,"901 / 2,423","901, 2423",Census SAIPE 2024,primary
+Concord,census.html,3,2,5,McDowell,2024 rate,37.19%,37.19,Census SAIPE 2024,primary
+Concord,census.html,3,3,2,Mercer,2025 in poverty / total,"2,055 / 8,873","2055, 8873",Census SAIPE 2025,primary
+Concord,census.html,3,3,3,Mercer,2025 rate,23.16%,23.16,Census SAIPE 2025,primary
+Concord,census.html,3,3,4,Mercer,2024 in poverty / total,"2,087 / 9,198","2087, 9198",Census SAIPE 2024,primary
+Concord,census.html,3,3,5,Mercer,2024 rate,22.69%,22.69,Census SAIPE 2024,primary
+Concord,census.html,3,4,2,Monroe,2025 in poverty / total,"411 / 1,871","411, 1871",Census SAIPE 2025,primary
+Concord,census.html,3,4,3,Monroe,2025 rate,21.97%,21.97,Census SAIPE 2025,primary
+Concord,census.html,3,4,4,Monroe,2024 in poverty / total,"316 / 1,773","316, 1773",Census SAIPE 2024,primary
+Concord,census.html,3,4,5,Monroe,2024 rate,17.82%,17.82,Census SAIPE 2024,primary
+Concord,census.html,3,5,2,Summers,2025 in poverty / total,"318 / 1,463","318, 1463",Census SAIPE 2025,primary
+Concord,census.html,3,5,3,Summers,2025 rate,21.74%,21.74,Census SAIPE 2025,primary
+Concord,census.html,3,5,4,Summers,2024 in poverty / total,"336 / 1,372","336, 1372",Census SAIPE 2024,primary
+Concord,census.html,3,5,5,Summers,2024 rate,24.49%,24.49,Census SAIPE 2024,primary
+Concord,census.html,3,6,2,Five districts,2025 in poverty / total,"4,455 / 18,924","4455, 18924",Census SAIPE 2025,primary
+Concord,census.html,3,6,3,Five districts,2025 rate,23.54%,23.54,Census SAIPE 2025,primary
+Concord,census.html,3,6,4,Five districts,2024 in poverty / total,"4,505 / 19,411","4505, 19411",Census SAIPE 2024,primary
+Concord,census.html,3,6,5,Five districts,2024 rate,23.21%,23.21,Census SAIPE 2024,primary
+Concord,census.html,3,7,2,WV (55 districts),2025 in poverty / total,"43,394 / 258,608","43394, 258608",Census SAIPE 2025,primary
+Concord,census.html,3,7,3,WV (55 districts),2025 rate,16.78%,16.78,Census SAIPE 2025,primary
+Concord,census.html,3,7,4,WV (55 districts),2024 in poverty / total,"49,459 / 262,244","49459, 262244",Census SAIPE 2024,primary
+Concord,census.html,3,7,5,WV (55 districts),2024 rate,18.86%,18.86,Census SAIPE 2024,primary
+Concord,census.html,4,1,2,Greenbrier,Median household income,"$48,218",48218,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,1,3,Greenbrier,With a computer,87.5%,87.5,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,1,4,Greenbrier,With broadband,83.6%,83.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,2,2,McDowell,Median household income,"$31,559",31559,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,2,3,McDowell,With a computer,86.6%,86.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,2,4,McDowell,With broadband,85.5%,85.5,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,3,2,Mercer,Median household income,"$53,210",53210,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,3,3,Mercer,With a computer,91.9%,91.9,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,3,4,Mercer,With broadband,86.5%,86.5,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,4,2,Monroe,Median household income,"$56,750",56750,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,4,3,Monroe,With a computer,88.4%,88.4,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,4,4,Monroe,With broadband,80.6%,80.6,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,5,2,Summers,Median household income,"$40,699",40699,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,5,3,Summers,With a computer,77.3%,77.3,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,5,4,Summers,With broadband,72.3%,72.3,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,6,2,West Virginia,Median household income,"$59,608",59608,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,6,3,West Virginia,With a computer,91.2%,91.2,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,6,4,West Virginia,With broadband,86.1%,86.1,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,7,2,United States,Median household income,"$80,734",80734,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,7,3,United States,With a computer,95.5%,95.5,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,census.html,4,7,4,United States,With broadband,91.0%,91.0,"ACS B19013, B28001, B28002, B08013 and B08303",primary
+Concord,data.html,1,1,2,Greenbrier,Family,"$66,967",66967,ACS family and household medians,primary
+Concord,data.html,1,1,3,Greenbrier,Household,"$48,218",48218,ACS family and household medians,primary
+Concord,data.html,1,1,4,Greenbrier,Family median minus WV,"−$10,743",-10743,ACS family and household medians,primary
+Concord,data.html,1,2,2,McDowell,Family,"$39,955",39955,ACS family and household medians,primary
+Concord,data.html,1,2,3,McDowell,Household,"$31,559",31559,ACS family and household medians,primary
+Concord,data.html,1,2,4,McDowell,Family median minus WV,"−$37,755",-37755,ACS family and household medians,primary
+Concord,data.html,1,3,2,Mercer,Family,"$71,953",71953,ACS family and household medians,primary
+Concord,data.html,1,3,3,Mercer,Household,"$53,210",53210,ACS family and household medians,primary
+Concord,data.html,1,3,4,Mercer,Family median minus WV,"−$5,757",-5757,ACS family and household medians,primary
+Concord,data.html,1,4,2,Monroe,Family,"$71,952",71952,ACS family and household medians,primary
+Concord,data.html,1,4,3,Monroe,Household,"$56,750",56750,ACS family and household medians,primary
+Concord,data.html,1,4,4,Monroe,Family median minus WV,"−$5,758",-5758,ACS family and household medians,primary
+Concord,data.html,1,5,2,Summers,Family,"$65,938",65938,ACS family and household medians,primary
+Concord,data.html,1,5,3,Summers,Household,"$40,699",40699,ACS family and household medians,primary
+Concord,data.html,1,5,4,Summers,Family median minus WV,"−$11,772",-11772,ACS family and household medians,primary
+Concord,data.html,1,6,2,West Virginia,Family,"$77,710",77710,ACS family and household medians,primary
+Concord,data.html,1,6,3,West Virginia,Household,"$59,608",59608,ACS family and household medians,primary
+Concord,data.html,2,1,2,Greenbrier,Total population,"31,578",31578,Census SAIPE 2025,primary
+Concord,data.html,2,1,3,Greenbrier,Ages 5–17,"4,447",4447,Census SAIPE 2025,primary
+Concord,data.html,2,1,4,Greenbrier,Related children ages 5–17 in families in poverty,901,901,Census SAIPE 2025,primary
+Concord,data.html,2,1,5,Greenbrier,Rate,20.26%,20.26,Census SAIPE 2025,primary
+Concord,data.html,2,2,2,McDowell,Total population,"16,878",16878,Census SAIPE 2025,primary
+Concord,data.html,2,2,3,McDowell,Ages 5–17,"2,270",2270,Census SAIPE 2025,primary
+Concord,data.html,2,2,4,McDowell,Related children ages 5–17 in families in poverty,770,770,Census SAIPE 2025,primary
+Concord,data.html,2,2,5,McDowell,Rate,33.92%,33.92,Census SAIPE 2025,primary
+Concord,data.html,2,3,2,Mercer,Total population,"57,503",57503,Census SAIPE 2025,primary
+Concord,data.html,2,3,3,Mercer,Ages 5–17,"8,873",8873,Census SAIPE 2025,primary
+Concord,data.html,2,3,4,Mercer,Related children ages 5–17 in families in poverty,"2,055",2055,Census SAIPE 2025,primary
+Concord,data.html,2,3,5,Mercer,Rate,23.16%,23.16,Census SAIPE 2025,primary
+Concord,data.html,2,4,2,Monroe,Total population,"12,491",12491,Census SAIPE 2025,primary
+Concord,data.html,2,4,3,Monroe,Ages 5–17,"1,871",1871,Census SAIPE 2025,primary
+Concord,data.html,2,4,4,Monroe,Related children ages 5–17 in families in poverty,411,411,Census SAIPE 2025,primary
+Concord,data.html,2,4,5,Monroe,Rate,21.97%,21.97,Census SAIPE 2025,primary
+Concord,data.html,2,5,2,Summers,Total population,"11,532",11532,Census SAIPE 2025,primary
+Concord,data.html,2,5,3,Summers,Ages 5–17,"1,463",1463,Census SAIPE 2025,primary
+Concord,data.html,2,5,4,Summers,Related children ages 5–17 in families in poverty,318,318,Census SAIPE 2025,primary
+Concord,data.html,2,5,5,Summers,Rate,21.74%,21.74,Census SAIPE 2025,primary
+Concord,data.html,2,6,2,Five districts,Total population,"129,982",129982,Census SAIPE 2025,primary
+Concord,data.html,2,6,3,Five districts,Ages 5–17,"18,924",18924,Census SAIPE 2025,primary
+Concord,data.html,2,6,4,Five districts,Related children ages 5–17 in families in poverty,"4,455",4455,Census SAIPE 2025,primary
+Concord,data.html,2,6,5,Five districts,Rate,23.54%,23.54,Census SAIPE 2025,primary
+Concord,data.html,2,7,2,All 55 WV districts,Total population,"1,766,147",1766147,Census SAIPE 2025,primary
+Concord,data.html,2,7,3,All 55 WV districts,Ages 5–17,"258,608",258608,Census SAIPE 2025,primary
+Concord,data.html,2,7,4,All 55 WV districts,Related children ages 5–17 in families in poverty,"43,394",43394,Census SAIPE 2025,primary
+Concord,data.html,2,7,5,All 55 WV districts,Rate,16.78%,16.78,Census SAIPE 2025,primary
+Concord,data.html,3,1,2,Greenbrier,High school or higher,87.3%,87.3,ACS educational attainment,primary
+Concord,data.html,3,1,3,Greenbrier,Bachelor’s or higher,22.2%,22.2,ACS educational attainment,primary
+Concord,data.html,3,1,4,Greenbrier,Bachelor’s gap vs. WV (points),-1.9,-1.9,ACS educational attainment,primary
+Concord,data.html,3,2,2,McDowell,High school or higher,75.5%,75.5,ACS educational attainment,primary
+Concord,data.html,3,2,3,McDowell,Bachelor’s or higher,6.8%,6.8,ACS educational attainment,primary
+Concord,data.html,3,2,4,McDowell,Bachelor’s gap vs. WV (points),-17.3,-17.3,ACS educational attainment,primary
+Concord,data.html,3,3,2,Mercer,High school or higher,88.6%,88.6,ACS educational attainment,primary
+Concord,data.html,3,3,3,Mercer,Bachelor’s or higher,22.9%,22.9,ACS educational attainment,primary
+Concord,data.html,3,3,4,Mercer,Bachelor’s gap vs. WV (points),-1.2,-1.2,ACS educational attainment,primary
+Concord,data.html,3,4,2,Monroe,High school or higher,87.6%,87.6,ACS educational attainment,primary
+Concord,data.html,3,4,3,Monroe,Bachelor’s or higher,15.4%,15.4,ACS educational attainment,primary
+Concord,data.html,3,4,4,Monroe,Bachelor’s gap vs. WV (points),-8.7,-8.7,ACS educational attainment,primary
+Concord,data.html,3,5,2,Summers,High school or higher,83.2%,83.2,ACS educational attainment,primary
+Concord,data.html,3,5,3,Summers,Bachelor’s or higher,18.8%,18.8,ACS educational attainment,primary
+Concord,data.html,3,5,4,Summers,Bachelor’s gap vs. WV (points),-5.3,-5.3,ACS educational attainment,primary
+Concord,data.html,3,6,2,West Virginia,High school or higher,89.3%,89.3,ACS educational attainment,primary
+Concord,data.html,3,6,3,West Virginia,Bachelor’s or higher,24.1%,24.1,ACS educational attainment,primary
+Concord,data.html,4,1,2,Greenbrier East,2024–25,90.28%,90.28,WVDE attendance and enrollment,primary
+Concord,data.html,4,1,3,Greenbrier East,2025–26,91.84%,91.84,WVDE attendance and enrollment,primary
+Concord,data.html,4,1,4,Greenbrier East,Change (points),+1.56,1.56,WVDE attendance and enrollment,primary
+Concord,data.html,4,1,5,Greenbrier East,"Grades 9–12, 2025–26",933,933,WVDE attendance and enrollment,primary
+Concord,data.html,4,2,2,Greenbrier West,2024–25,88.76%,88.76,WVDE attendance and enrollment,primary
+Concord,data.html,4,2,3,Greenbrier West,2025–26,89.14%,89.14,WVDE attendance and enrollment,primary
+Concord,data.html,4,2,4,Greenbrier West,Change (points),+0.38,0.38,WVDE attendance and enrollment,primary
+Concord,data.html,4,2,5,Greenbrier West,"Grades 9–12, 2025–26",363,363,WVDE attendance and enrollment,primary
+Concord,data.html,4,3,2,Mount View,2024–25,85.68%,85.68,WVDE attendance and enrollment,primary
+Concord,data.html,4,3,3,Mount View,2025–26,91.09%,91.09,WVDE attendance and enrollment,primary
+Concord,data.html,4,3,4,Mount View,Change (points),+5.41,5.41,WVDE attendance and enrollment,primary
+Concord,data.html,4,3,5,Mount View,"Grades 9–12, 2025–26",294,294,WVDE attendance and enrollment,primary
+Concord,data.html,4,4,2,River View,2024–25,85.19%,85.19,WVDE attendance and enrollment,primary
+Concord,data.html,4,4,3,River View,2025–26,88.34%,88.34,WVDE attendance and enrollment,primary
+Concord,data.html,4,4,4,River View,Change (points),+3.15,3.15,WVDE attendance and enrollment,primary
+Concord,data.html,4,4,5,River View,"Grades 9–12, 2025–26",375,375,WVDE attendance and enrollment,primary
+Concord,data.html,4,5,2,Bluefield,2024–25,91.86%,91.86,WVDE attendance and enrollment,primary
+Concord,data.html,4,5,3,Bluefield,2025–26,94.42%,94.42,WVDE attendance and enrollment,primary
+Concord,data.html,4,5,4,Bluefield,Change (points),+2.56,2.56,WVDE attendance and enrollment,primary
+Concord,data.html,4,5,5,Bluefield,"Grades 9–12, 2025–26",581,581,WVDE attendance and enrollment,primary
+Concord,data.html,4,6,2,Montcalm,2024–25,88.89%,88.89,WVDE attendance and enrollment,primary
+Concord,data.html,4,6,3,Montcalm,2025–26,94.05%,94.05,WVDE attendance and enrollment,primary
+Concord,data.html,4,6,4,Montcalm,Change (points),+5.16,5.16,WVDE attendance and enrollment,primary
+Concord,data.html,4,6,5,Montcalm,"Grades 9–12, 2025–26",170,170,WVDE attendance and enrollment,primary
+Concord,data.html,4,7,2,PikeView,2024–25,90.17%,90.17,WVDE attendance and enrollment,primary
+Concord,data.html,4,7,3,PikeView,2025–26,93.96%,93.96,WVDE attendance and enrollment,primary
+Concord,data.html,4,7,4,PikeView,Change (points),+3.79,3.79,WVDE attendance and enrollment,primary
+Concord,data.html,4,7,5,PikeView,"Grades 9–12, 2025–26",607,607,WVDE attendance and enrollment,primary
+Concord,data.html,4,8,2,Princeton Senior,2024–25,88.97%,88.97,WVDE attendance and enrollment,primary
+Concord,data.html,4,8,3,Princeton Senior,2025–26,92.18%,92.18,WVDE attendance and enrollment,primary
+Concord,data.html,4,8,4,Princeton Senior,Change (points),+3.21,3.21,WVDE attendance and enrollment,primary
+Concord,data.html,4,8,5,Princeton Senior,"Grades 9–12, 2025–26",911,911,WVDE attendance and enrollment,primary
+Concord,data.html,4,9,2,James Monroe,2024–25,91.21%,91.21,WVDE attendance and enrollment,primary
+Concord,data.html,4,9,3,James Monroe,2025–26,92.09%,92.09,WVDE attendance and enrollment,primary
+Concord,data.html,4,9,4,James Monroe,Change (points),+0.88,0.88,WVDE attendance and enrollment,primary
+Concord,data.html,4,9,5,James Monroe,"Grades 9–12, 2025–26",453,453,WVDE attendance and enrollment,primary
+Concord,data.html,4,10,2,Summers County Comprehensive,2024–25,90.63%,90.63,WVDE attendance and enrollment,primary
+Concord,data.html,4,10,3,Summers County Comprehensive,2025–26,91.47%,91.47,WVDE attendance and enrollment,primary
+Concord,data.html,4,10,4,Summers County Comprehensive,Change (points),+0.84,0.84,WVDE attendance and enrollment,primary
+Concord,data.html,4,10,5,Summers County Comprehensive,"Grades 9–12, 2025–26",336,336,WVDE attendance and enrollment,primary
+Concord,data.html,5,1,2,Greenbrier,"2024–25 dropout, grades 7–12",1.10%,1.10,"District-verification CSV, interactive ZoomWV",local
+Concord,data.html,5,1,3,Greenbrier,2025–26 enrollment¹,"4,223",4223,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,1,4,Greenbrier,2025–26 counselor FTE,16,16,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,1,5,Greenbrier,Students per FTE,263.94,263.94,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,2,2,McDowell,"2024–25 dropout, grades 7–12",1.50%,1.50,"District-verification CSV, interactive ZoomWV",local
+Concord,data.html,5,2,3,McDowell,2025–26 enrollment¹,"2,089",2089,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,2,4,McDowell,2025–26 counselor FTE,8,8,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,2,5,McDowell,Students per FTE,261.13,261.13,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,3,2,Mercer,"2024–25 dropout, grades 7–12",1.60%,1.60,"District-verification CSV, interactive ZoomWV",local
+Concord,data.html,5,3,3,Mercer,2025–26 enrollment¹,"7,906",7906,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,3,4,Mercer,2025–26 counselor FTE,29,29,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,3,5,Mercer,Students per FTE,272.62,272.62,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,4,2,Monroe,"2024–25 dropout, grades 7–12",0.10%,0.10,"District-verification CSV, interactive ZoomWV",local
+Concord,data.html,5,4,3,Monroe,2025–26 enrollment¹,"1,548",1548,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,4,4,Monroe,2025–26 counselor FTE,6,6,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,4,5,Monroe,Students per FTE,258.00,258,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,5,2,Summers,"2024–25 dropout, grades 7–12",0.50%,0.50,"District-verification CSV, interactive ZoomWV",local
+Concord,data.html,5,5,3,Summers,2025–26 enrollment¹,"1,053",1053,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,5,4,Summers,2025–26 counselor FTE,4,4,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,5,5,Summers,Students per FTE,263.25,263.25,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,6,2,West Virginia,"2024–25 dropout, grades 7–12",0.60%,0.60,"District-verification CSV, interactive ZoomWV",local
+Concord,data.html,5,6,3,West Virginia,2025–26 enrollment¹,"230,714",230714,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,6,4,West Virginia,2025–26 counselor FTE,768.9,768.9,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,5,6,5,West Virginia,Students per FTE,300.06,300.06,WVDE 2025–26 counselor workbook,primary
+Concord,data.html,6,1,2,Greenbrier,"Annual dropout, grades 7–12",1.10%,1.1,"District CSV, interactive ZoomWV",local
+Concord,data.html,6,1,3,Greenbrier,Four-year graduation,88.18%,88.18,WVDE graduation,primary
+Concord,data.html,6,2,2,McDowell,"Annual dropout, grades 7–12",1.50%,1.5,"District CSV, interactive ZoomWV",local
+Concord,data.html,6,2,3,McDowell,Four-year graduation,85.08%,85.08,WVDE graduation,primary
+Concord,data.html,6,3,2,Mercer,"Annual dropout, grades 7–12",1.60%,1.6,"District CSV, interactive ZoomWV",local
+Concord,data.html,6,3,3,Mercer,Four-year graduation,89.21%,89.21,WVDE graduation,primary
+Concord,data.html,6,4,2,Monroe,"Annual dropout, grades 7–12",0.10%,0.1,"District CSV, interactive ZoomWV",local
+Concord,data.html,6,4,3,Monroe,Four-year graduation,96.04%,96.04,WVDE graduation,primary
+Concord,data.html,6,5,2,Summers,"Annual dropout, grades 7–12",0.50%,0.5,"District CSV, interactive ZoomWV",local
+Concord,data.html,6,5,3,Summers,Four-year graduation,98.95%,98.95,WVDE graduation,primary
+Concord,data.html,6,6,2,West Virginia,"Annual dropout, grades 7–12",0.60%,0.6,"District CSV, interactive ZoomWV",local
+Concord,data.html,6,6,3,West Virginia,Four-year graduation,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,1,3,Greenbrier East,School rate,90.24%,90.24,WVDE graduation,primary
+Concord,data.html,7,1,4,Greenbrier East,District rate,88.18%,88.18,WVDE graduation,primary
+Concord,data.html,7,1,5,Greenbrier East,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,2,3,Greenbrier West,School rate,83.17%,83.17,WVDE graduation,primary
+Concord,data.html,7,2,4,Greenbrier West,District rate,88.18%,88.18,WVDE graduation,primary
+Concord,data.html,7,2,5,Greenbrier West,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,3,3,Mount View,School rate,80.00%,80,WVDE graduation,primary
+Concord,data.html,7,3,4,Mount View,District rate,85.08%,85.08,WVDE graduation,primary
+Concord,data.html,7,3,5,Mount View,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,4,3,River View,School rate,88.29%,88.29,WVDE graduation,primary
+Concord,data.html,7,4,4,River View,District rate,85.08%,85.08,WVDE graduation,primary
+Concord,data.html,7,4,5,River View,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,5,3,Bluefield,School rate,80.59%,80.59,WVDE graduation,primary
+Concord,data.html,7,5,4,Bluefield,District rate,89.21%,89.21,WVDE graduation,primary
+Concord,data.html,7,5,5,Bluefield,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,6,3,Montcalm,School rate,100.00%,100,WVDE graduation,primary
+Concord,data.html,7,6,4,Montcalm,District rate,89.21%,89.21,WVDE graduation,primary
+Concord,data.html,7,6,5,Montcalm,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,7,3,PikeView,School rate,93.29%,93.29,WVDE graduation,primary
+Concord,data.html,7,7,4,PikeView,District rate,89.21%,89.21,WVDE graduation,primary
+Concord,data.html,7,7,5,PikeView,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,8,3,Princeton Senior,School rate,91.18%,91.18,WVDE graduation,primary
+Concord,data.html,7,8,4,Princeton Senior,District rate,89.21%,89.21,WVDE graduation,primary
+Concord,data.html,7,8,5,Princeton Senior,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,9,3,James Monroe,School rate,96.04%,96.04,WVDE graduation,primary
+Concord,data.html,7,9,4,James Monroe,District rate,96.04%,96.04,WVDE graduation,primary
+Concord,data.html,7,9,5,James Monroe,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,7,10,3,Summers County Comprehensive,School rate,98.95%,98.95,WVDE graduation,primary
+Concord,data.html,7,10,4,Summers County Comprehensive,District rate,98.95%,98.95,WVDE graduation,primary
+Concord,data.html,7,10,5,Summers County Comprehensive,State rate,92.80%,92.8,WVDE graduation,primary
+Concord,data.html,8,1,3,Greenbrier East,2023,52.6%,52.6,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,1,4,Greenbrier East,2024,49.5%,49.5,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,1,5,Greenbrier East,2025,53.9%,53.9,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,1,6,Greenbrier East,2025 minus WV (points),+6.9,6.9,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,2,3,Greenbrier West,2023,38.7%,38.7,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,2,4,Greenbrier West,2024,40.9%,40.9,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,2,5,Greenbrier West,2025,49.4%,49.4,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,2,6,Greenbrier West,2025 minus WV (points),+2.4,2.4,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,3,3,Mount View,2023,35.6%,35.6,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,3,4,Mount View,2024,27.1%,27.1,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,3,5,Mount View,2025,26.6%,26.6,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,3,6,Mount View,2025 minus WV (points),-20.4,-20.4,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,4,3,River View,2023,40.2%,40.2,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,4,4,River View,2024,37.3%,37.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,4,5,River View,2025,31.3%,31.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,4,6,River View,2025 minus WV (points),-15.7,-15.7,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,5,3,Bluefield,2023,35.4%,35.4,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,5,4,Bluefield,2024,39.8%,39.8,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,5,5,Bluefield,2025,37.6%,37.6,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,5,6,Bluefield,2025 minus WV (points),-9.4,-9.4,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,6,3,Montcalm,2023,29.0%,29.0,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,6,4,Montcalm,2024,18.9%,18.9,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,6,5,Montcalm,2025,37.8%,37.8,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,6,6,Montcalm,2025 minus WV (points),-9.2,-9.2,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,7,3,PikeView,2023,43.8%,43.8,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,7,4,PikeView,2024,47.3%,47.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,7,5,PikeView,2025,42.8%,42.8,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,7,6,PikeView,2025 minus WV (points),-4.2,-4.2,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,8,3,Princeton Senior,2023,53.2%,53.2,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,8,4,Princeton Senior,2024,41.3%,41.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,8,5,Princeton Senior,2025,47.7%,47.7,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,8,6,Princeton Senior,2025 minus WV (points),+0.7,0.7,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,9,3,James Monroe,2023,46.2%,46.2,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,9,4,James Monroe,2024,51.9%,51.9,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,9,5,James Monroe,2025,54.3%,54.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,9,6,James Monroe,2025 minus WV (points),+7.3,7.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,10,3,Summers County Comprehensive,2023,31.0%,31.0,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,10,4,Summers County Comprehensive,2024,38.1%,38.1,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,10,5,Summers County Comprehensive,2025,46.7%,46.7,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,10,6,Summers County Comprehensive,2025 minus WV (points),-0.3,-0.3,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,11,3,WV public high schools,2023,47.4%,47.4,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,11,4,WV public high schools,2024,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+Concord,data.html,8,11,5,WV public high schools,2025,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+Concord,data.html,9,1,2,Greenbrier East,2019,52%,52,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,1,3,Greenbrier East,2020,47%,47,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,1,4,Greenbrier East,2021,50%,50,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,1,5,Greenbrier East,2022,52%,52,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,1,6,Greenbrier East,2023,53%,53,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,1,7,Greenbrier East,County 2023,49%,49,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,1,8,Greenbrier East,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 47. Restored name in review copy.",primary
+Concord,data.html,9,2,2,Greenbrier West,2019,47%,47,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,2,3,Greenbrier West,2020,52%,52,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,2,4,Greenbrier West,2021,42%,42,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,2,5,Greenbrier West,2022,39%,39,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,2,6,Greenbrier West,2023,39%,39,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,2,7,Greenbrier West,County 2023,49%,49,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,2,8,Greenbrier West,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 49. Restored name in review copy.",primary
+Concord,data.html,9,3,2,Mount View,2019,41%,41,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,3,3,Mount View,2020,34%,34,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,3,4,Mount View,2021,33%,33,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,3,5,Mount View,2022,39%,39,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,3,6,Mount View,2023,36%,36,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,3,7,Mount View,County 2023,38%,38,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,3,8,Mount View,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 121. Restored name in review copy.",primary
+Concord,data.html,9,4,2,River View,2019,37%,37,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,4,3,River View,2020,42%,42,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,4,4,River View,2021,29%,29,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,4,5,River View,2022,32%,32,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,4,6,River View,2023,40%,40,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,4,7,River View,County 2023,38%,38,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,4,8,River View,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 123. Restored name in review copy.",primary
+Concord,data.html,9,5,2,Bluefield,2019,47%,47,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,5,3,Bluefield,2020,47%,47,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,5,4,Bluefield,2021,44%,44,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,5,5,Bluefield,2022,45%,45,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,5,6,Bluefield,2023,35%,35,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,5,7,Bluefield,County 2023,45%,45,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,5,8,Bluefield,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 125. Restored name in review copy.",primary
+Concord,data.html,9,6,2,Montcalm,2019,32%,32,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,6,3,Montcalm,2020,31%,31,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,6,4,Montcalm,2021,26%,26,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,6,5,Montcalm,2022,23%,23,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,6,6,Montcalm,2023,29%,29,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,6,7,Montcalm,County 2023,45%,45,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,6,8,Montcalm,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 127. Restored name in review copy.",primary
+Concord,data.html,9,7,2,PikeView,2019,41%,41,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,7,3,PikeView,2020,45%,45,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,7,4,PikeView,2021,39%,39,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,7,5,PikeView,2022,35%,35,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,7,6,PikeView,2023,44%,44,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,7,7,PikeView,County 2023,45%,45,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,7,8,PikeView,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 129. Restored name in review copy.",primary
+Concord,data.html,9,8,2,Princeton Senior,2019,47%,47,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,8,3,Princeton Senior,2020,47%,47,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,8,4,Princeton Senior,2021,45%,45,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,8,5,Princeton Senior,2022,46%,46,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,8,6,Princeton Senior,2023,53%,53,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,8,7,Princeton Senior,County 2023,45%,45,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,8,8,Princeton Senior,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 131. Restored name in review copy.",primary
+Concord,data.html,9,9,2,James Monroe,2019,47%,47,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,9,3,James Monroe,2020,47%,47,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,9,4,James Monroe,2021,47%,47,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,9,5,James Monroe,2022,46%,46,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,9,6,James Monroe,2023,46%,46,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,9,7,James Monroe,County 2023,46%,46,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,9,8,James Monroe,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 147. Restored name in review copy.",primary
+Concord,data.html,9,10,2,Summers County Comprehensive,2019,51%,51,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,9,10,3,Summers County Comprehensive,2020,53%,53,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,9,10,4,Summers County Comprehensive,2021,44%,44,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,9,10,5,Summers County Comprehensive,2022,41%,41,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,9,10,6,Summers County Comprehensive,2023,31%,31,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,9,10,7,Summers County Comprehensive,County 2023,31%,31,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,9,10,8,Summers County Comprehensive,WV 2023,47%,47,"WVHEPC 2019–23 booklet, PDF page 189. Restored name in review copy.",primary
+Concord,data.html,10,1,2,Greenbrier,Enrollment,"4,397",4397,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,1,3,Greenbrier,Total counselor FTE,17.00,17.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,1,4,Greenbrier,Students per FTE,258.65,258.65,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,1,5,Greenbrier,High school FTE¹,5.00,5.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,1,6,Greenbrier,Combined FTE¹,1.00,1.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,2,2,McDowell,Enrollment,"2,236",2236,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,2,3,McDowell,Total counselor FTE,8.00,8.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,2,4,McDowell,Students per FTE,279.50,279.50,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,2,5,McDowell,High school FTE¹,3.00,3.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,2,6,McDowell,Combined FTE¹,0.00,0,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,3,2,Mercer,Enrollment,"8,231",8231,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,3,3,Mercer,Total counselor FTE,27.00,27.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,3,4,Mercer,Students per FTE,304.85,304.85,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,3,5,Mercer,High school FTE¹,7.00,7.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,3,6,Mercer,Combined FTE¹,2.00,2.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,4,2,Monroe,Enrollment,"1,594",1594,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,4,3,Monroe,Total counselor FTE,5.00,5.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,4,4,Monroe,Students per FTE,318.80,318.80,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,4,5,Monroe,High school FTE¹,1.00,1.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,4,6,Monroe,Combined FTE¹,0.00,0,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,5,2,Summers,Enrollment,"1,133",1133,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,5,3,Summers,Total counselor FTE,4.00,4.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,5,4,Summers,Students per FTE,283.25,283.25,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,5,5,Summers,High school FTE¹,1.00,1.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,5,6,Summers,Combined FTE¹,1.00,1.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,6,2,West Virginia,Enrollment,"237,658",237658,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,6,3,West Virginia,Total counselor FTE,783.80,783.80,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,6,4,West Virginia,Students per FTE,303.21,303.21,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,6,5,West Virginia,High school FTE¹,259.00,259.00,WVDE 2024–25 counselor tables,primary
+Concord,data.html,10,6,6,West Virginia,Combined FTE¹,45.20,45.20,WVDE 2024–25 counselor tables,primary
+Concord,data.html,11,1,2,Greenbrier East,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,1,3,Greenbrier East,2024–25 enrollment¹,NCES · Greenbrier East · 540039000230,997,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,1,4,Greenbrier East,2026–27 enrollment²,880,880,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,1,5,Greenbrier East,Listed counselors,4,4,School need CSV. Confirm current FTE. Obtain a dated record before citation.,provisional
+Concord,data.html,11,2,2,Greenbrier West,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,2,3,Greenbrier West,2024–25 enrollment¹,NCES · Greenbrier West · 540039000232,350,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,2,4,Greenbrier West,2026–27 enrollment²,339,339,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,2,5,Greenbrier West,Listed counselors,2,2,School need CSV. Confirm current FTE. Obtain a dated record before citation.,provisional
+Concord,data.html,11,3,2,Mount View,2024–25 grades¹,6–12,"6, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,3,3,Mount View,2024–25 enrollment¹,NCES · Mount View · 540081001246,521,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,3,4,Mount View,2026–27 enrollment²,455,455,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,3,5,Mount View,Listed counselors,2,2,School need CSV. Confirm current FTE. Obtain a dated record before citation.,provisional
+Concord,data.html,11,3,6,Mount View,Staffing evidence and limits,"McDowell County Schools · 2026–27 course guide (PDF), p. 17 Two listings in the 2026–27 guide. Request the grades 9–12 share.",,Context or narrative. No numeric claim certified.,context
+Concord,data.html,11,4,2,River View,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,4,3,River View,2024–25 enrollment¹,NCES · River View · 540081001477,405,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,4,4,River View,2026–27 enrollment²,358,358,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,4,5,River View,Listed counselors,2,2,School need CSV. Confirm current FTE. Obtain a dated record before citation.,provisional
+Concord,data.html,11,4,6,River View,Staffing evidence and limits,"McDowell County Schools · 2026–27 course guide (PDF), p. 17 Two listings in the 2026–27 guide. Confirm assigned FTE.",,Context or narrative. No numeric claim certified.,context
+Concord,data.html,11,5,2,Bluefield,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,5,3,Bluefield,2024–25 enrollment¹,NCES · Bluefield · 540084000674,618,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,5,4,Bluefield,2026–27 enrollment²,539,539,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,6,2,Montcalm,2024–25 grades¹,7–12,"7, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,6,3,Montcalm,2024–25 enrollment¹,NCES · Montcalm · 540084000697,269,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,6,4,Montcalm,2026–27 enrollment²,250,250,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,6,6,Montcalm,Staffing evidence and limits,Montcalm · staff records (local) A counselor is listed. Confirm grades 9–12 coverage.,,Context or narrative. No numeric claim certified.,context
+Concord,data.html,11,7,2,PikeView,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,7,3,PikeView,2024–25 enrollment¹,NCES · PikeView · 540084000741,629,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,7,4,PikeView,2026–27 enrollment²,565,565,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,7,6,PikeView,Staffing evidence and limits,"PikeView · school news, p. 54 Historical announcement only. Obtain a dated assignment list.",,Context or narrative. No numeric claim certified.,context
+Concord,data.html,11,8,2,Princeton Senior,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,8,3,Princeton Senior,2024–25 enrollment¹,NCES · Princeton Senior · 540084000701,925,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,8,4,Princeton Senior,2026–27 enrollment²,896,896,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,9,2,James Monroe,2024–25 grades¹,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,9,3,James Monroe,2024–25 enrollment¹,NCES · James Monroe · 540096000768,460,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,9,4,James Monroe,2026–27 enrollment²,459,459,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,11,9,6,James Monroe,Staffing evidence and limits,"James Monroe · staff records (local) · Monroe County Schools · Title III contacts (PDF), p. 2 Staff documents differ. Confirm the current as",,Context or narrative. No numeric claim certified.,context
+Concord,data.html,11,10,2,Summers County Comprehensive,2024–25 grades¹,6–12,"6, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,data.html,11,10,3,Summers County Comprehensive,2024–25 enrollment¹,NCES · Summers County Comprehensive · 540135001603,627,NCES ID displaced enrollment. Restored 2024–25 CCD figure.,display
+Concord,data.html,11,10,4,Summers County Comprehensive,2026–27 enrollment²,531,531,"School need CSV, 2026–27 ZoomWV",local
+Concord,data.html,12,1,2,Greenbrier,With a computer,87.5%,87.5,ACS digital access,primary
+Concord,data.html,12,1,3,Greenbrier,With broadband subscription,83.6%,83.6,ACS digital access,primary
+Concord,data.html,12,2,2,McDowell,With a computer,86.6%,86.6,ACS digital access,primary
+Concord,data.html,12,2,3,McDowell,With broadband subscription,85.5%,85.5,ACS digital access,primary
+Concord,data.html,12,3,2,Mercer,With a computer,91.9%,91.9,ACS digital access,primary
+Concord,data.html,12,3,3,Mercer,With broadband subscription,86.5%,86.5,ACS digital access,primary
+Concord,data.html,12,4,2,Monroe,With a computer,88.4%,88.4,ACS digital access,primary
+Concord,data.html,12,4,3,Monroe,With broadband subscription,80.6%,80.6,ACS digital access,primary
+Concord,data.html,12,5,2,Summers,With a computer,77.3%,77.3,ACS digital access,primary
+Concord,data.html,12,5,3,Summers,With broadband subscription,72.3%,72.3,ACS digital access,primary
+Concord,data.html,12,6,2,West Virginia,With a computer,91.2%,91.2,ACS digital access,primary
+Concord,data.html,12,6,3,West Virginia,With broadband subscription,86.1%,86.1,ACS digital access,primary
+Concord,index.html,1,1,2,Greenbrier,Poverty 2025,20.26%,20.26,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,1,3,Greenbrier,Bachelor’s+ 2020–24,22.2%,22.2,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,1,4,Greenbrier,Graduation 2025,88.18%,88.18,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,2,2,McDowell,Poverty 2025,33.92%,33.92,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,2,3,McDowell,Bachelor’s+ 2020–24,6.8%,6.8,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,2,4,McDowell,Graduation 2025,85.08%,85.08,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,3,2,Mercer,Poverty 2025,23.16%,23.16,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,3,3,Mercer,Bachelor’s+ 2020–24,22.9%,22.9,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,3,4,Mercer,Graduation 2025,89.21%,89.21,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,4,2,Monroe,Poverty 2025,21.97%,21.97,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,4,3,Monroe,Bachelor’s+ 2020–24,15.4%,15.4,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,4,4,Monroe,Graduation 2025,96.04%,96.04,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,5,2,Summers,Poverty 2025,21.74%,21.74,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,5,3,Summers,Bachelor’s+ 2020–24,18.8%,18.8,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,5,4,Summers,Graduation 2025,98.95%,98.95,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,6,2,West Virginia,Poverty 2025,16.78%,16.78,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,6,3,West Virginia,Bachelor’s+ 2020–24,24.1%,24.1,"SAIPE, ACS and WVDE graduation",primary
+Concord,index.html,1,6,4,West Virginia,Graduation 2025,92.80%,92.8,"SAIPE, ACS and WVDE graduation",primary
+Concord,objectives.html,1,1,2,A. GPA,Points,1,1,34 CFR 645.31 objective points,primary
+Concord,objectives.html,1,1,4,A. GPA,Who meets the objective,Cumulative GPA of at least 2.5 on a 4.0 scale at school year end.,,Context or narrative. No numeric claim certified.,context
+Concord,objectives.html,1,2,2,B. State assessments,Points,1,1,34 CFR 645.31 objective points,primary
+Concord,objectives.html,1,3,2,C. Retention and graduation,Points,2,2,34 CFR 645.31 objective points,primary
+Concord,objectives.html,1,4,2,D. Rigorous program of study,Points,1,1,34 CFR 645.31 objective points,primary
+Concord,objectives.html,1,4,4,D. Rigorous program of study,Who meets the objective,Complete a rigorous secondary program through a qualifying route on page 3 of the profile.,,Context or narrative. No numeric claim certified.,context
+Concord,objectives.html,1,5,2,E. Postsecondary enrollment,Points,3,3,34 CFR 645.31 objective points,primary
+Concord,objectives.html,1,6,2,F. Postsecondary completion,Points,1,1,34 CFR 645.31 objective points,primary
+Concord,objectives.html,3,1,2,USAspending · Concord award P047A220586,FY 2025 participants,60,60,"Archived award list, verify current number",local
+Concord,objectives.html,3,2,2,USAspending · Concord award P047A220587,FY 2025 participants,90,90,"Archived award list, verify current number",local
+Concord,objectives.html,4,1,3,Greenbrier,WVDE district and school code,026-501,"26, -501",NCES CCD district and school codes,primary
+Concord,objectives.html,4,1,4,Greenbrier,Directory ZIP,24901,24901,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,1,5,Greenbrier,Source,NCES · Greenbrier East · 540039000230,540039000230,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,2,3,Greenbrier,WVDE district and school code,026-502,"26, -502",NCES CCD district and school codes,primary
+Concord,objectives.html,4,2,4,Greenbrier,Directory ZIP,25958,25958,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,2,5,Greenbrier,Source,NCES · Greenbrier West · 540039000232,540039000232,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,3,3,McDowell,WVDE district and school code,060-527,"60, -527",NCES CCD district and school codes,primary
+Concord,objectives.html,4,3,4,McDowell,Directory ZIP,24801,24801,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,3,5,McDowell,Source,NCES · Mount View · 540081001246,540081001246,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,4,3,McDowell,WVDE district and school code,060-520,"60, -520",NCES CCD district and school codes,primary
+Concord,objectives.html,4,4,4,McDowell,Directory ZIP,24817,24817,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,5,3,Mercer,WVDE district and school code,051-502,"51, -502",NCES CCD district and school codes,primary
+Concord,objectives.html,4,5,4,Mercer,Directory ZIP,24701,24701,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,5,5,Mercer,Source,NCES · Bluefield · 540084000674,540084000674,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,6,3,Mercer,WVDE district and school code,051-505,"51, -505",NCES CCD district and school codes,primary
+Concord,objectives.html,4,6,4,Mercer,Directory ZIP,24747,24747,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,6,5,Mercer,Source,NCES · Montcalm · 540084000697,540084000697,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,7,3,Mercer,WVDE district and school code,051-509,"51, -509",NCES CCD district and school codes,primary
+Concord,objectives.html,4,7,4,Mercer,Directory ZIP,24739,24739,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,7,5,Mercer,Source,NCES · PikeView · 540084000741,540084000741,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,8,3,Mercer,WVDE district and school code,051-507,"51, -507",NCES CCD district and school codes,primary
+Concord,objectives.html,4,8,4,Mercer,Directory ZIP,24740,24740,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,8,5,Mercer,Source,NCES · Princeton Senior · 540084000701,540084000701,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,9,3,Monroe,WVDE district and school code,057-503,"57, -503",NCES CCD district and school codes,primary
+Concord,objectives.html,4,9,4,Monroe,Directory ZIP,24951,24951,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,9,5,Monroe,Source,NCES · James Monroe · 540096000768,540096000768,NCES CCD 2024–25 school ID,primary
+Concord,objectives.html,4,10,3,Summers,WVDE district and school code,081-503,"81, -503",NCES CCD district and school codes,primary
+Concord,objectives.html,4,10,4,Summers,Directory ZIP,25951,25951,NCES directory profile for school ZIP,primary
+Concord,objectives.html,4,10,5,Summers,Source,NCES · Summers County Comprehensive · 540135001603,540135001603,NCES CCD 2024–25 school ID,primary
+Concord,overview.html,1,1,3,Greenbrier,Count,2,2,Count of schools in scope,calculated
+Concord,overview.html,1,2,3,McDowell,Count,2,2,Count of schools in scope,calculated
+Concord,overview.html,1,3,3,Mercer,Count,4,4,Count of schools in scope,calculated
+Concord,overview.html,1,4,3,Monroe,Count,1,1,Count of schools in scope,calculated
+Concord,overview.html,1,5,3,Summers,Count,1,1,Count of schools in scope,calculated
+Concord,overview.html,1,6,3,Total,Count,10,10,Count of schools in scope,calculated
+Concord,overview.html,2,1,2,USAspending · Concord award P047A220586,FY 2025 participants,60,60,"Archived award list, verify current number",local
+Concord,overview.html,2,2,2,USAspending · Concord award P047A220587,FY 2025 participants,90,90,"Archived award list, verify current number",local
+Concord,overview.html,3,1,2,A(i) Family income,Points,4,4,FY 2027 notice and 34 CFR 645.31,primary
+Concord,overview.html,3,2,2,A(ii) Adult educational attainment,Points,4,4,FY 2027 notice and 34 CFR 645.31,primary
+Concord,overview.html,3,3,2,A(iii) High school dropout rates,Points,4,4,FY 2027 notice and 34 CFR 645.31,primary
+Concord,overview.html,3,4,2,A(iv) College-going rates,Points,4,4,FY 2027 notice and 34 CFR 645.31,primary
+Concord,overview.html,3,4,4,A(iv) College-going rates,Next step,Use the 2023–25 series and matched state rates.,,Context or narrative. No numeric claim certified.,context
+Concord,overview.html,3,5,2,A(v) Student-to-counselor ratios,Points,4,4,FY 2027 notice and 34 CFR 645.31,primary
+Concord,overview.html,3,5,3,A(v) Student-to-counselor ratios,What the public data show,Federal 2023–24 school ratios complement WVDE district ratios.,,Context or narrative. No numeric claim certified.,context
+Concord,overview.html,3,6,2,"A(vi) Unaddressed academic, social and economic conditions",Points,4,4,FY 2027 notice and 34 CFR 645.31,primary
+Concord,overview.html,3,6,3,"A(vi) Unaddressed academic, social and economic conditions",What the public data show,Summers had the lowest broadband subscription rate at 72.3%.,,Context or narrative. No numeric claim certified.,context
+Concord,schools.html,1,1,2,Greenbrier East Greenbrier,All grades 2025–26,943,943,WVDE enrollment and graduation,primary
+Concord,schools.html,1,1,3,Greenbrier East Greenbrier,Grades 9–12 2025–26,933,933,WVDE enrollment and graduation,primary
+Concord,schools.html,1,1,4,Greenbrier East Greenbrier,2025 cohort,246,246,WVDE enrollment and graduation,primary
+Concord,schools.html,1,1,5,Greenbrier East Greenbrier,Graduates,222,222,WVDE enrollment and graduation,primary
+Concord,schools.html,1,1,6,Greenbrier East Greenbrier,Graduation rate,90.24%,90.24,WVDE enrollment and graduation,primary
+Concord,schools.html,1,2,2,Greenbrier West Greenbrier,All grades 2025–26,363,363,WVDE enrollment and graduation,primary
+Concord,schools.html,1,2,3,Greenbrier West Greenbrier,Grades 9–12 2025–26,363,363,WVDE enrollment and graduation,primary
+Concord,schools.html,1,2,4,Greenbrier West Greenbrier,2025 cohort,101,101,WVDE enrollment and graduation,primary
+Concord,schools.html,1,2,5,Greenbrier West Greenbrier,Graduates,84,84,WVDE enrollment and graduation,primary
+Concord,schools.html,1,2,6,Greenbrier West Greenbrier,Graduation rate,83.17%,83.17,WVDE enrollment and graduation,primary
+Concord,schools.html,1,3,2,Mount View McDowell,All grades 2025–26,504,504,WVDE enrollment and graduation,primary
+Concord,schools.html,1,3,3,Mount View McDowell,Grades 9–12 2025–26,294,294,WVDE enrollment and graduation,primary
+Concord,schools.html,1,3,4,Mount View McDowell,2025 cohort,70,70,WVDE enrollment and graduation,primary
+Concord,schools.html,1,3,5,Mount View McDowell,Graduates,56,56,WVDE enrollment and graduation,primary
+Concord,schools.html,1,3,6,Mount View McDowell,Graduation rate,80.00%,80,WVDE enrollment and graduation,primary
+Concord,schools.html,1,4,2,River View McDowell,All grades 2025–26,375,375,WVDE enrollment and graduation,primary
+Concord,schools.html,1,4,3,River View McDowell,Grades 9–12 2025–26,375,375,WVDE enrollment and graduation,primary
+Concord,schools.html,1,4,4,River View McDowell,2025 cohort,111,111,WVDE enrollment and graduation,primary
+Concord,schools.html,1,4,5,River View McDowell,Graduates,98,98,WVDE enrollment and graduation,primary
+Concord,schools.html,1,4,6,River View McDowell,Graduation rate,88.29%,88.29,WVDE enrollment and graduation,primary
+Concord,schools.html,1,5,2,Bluefield Mercer,All grades 2025–26,581,581,WVDE enrollment and graduation,primary
+Concord,schools.html,1,5,3,Bluefield Mercer,Grades 9–12 2025–26,581,581,WVDE enrollment and graduation,primary
+Concord,schools.html,1,5,4,Bluefield Mercer,2025 cohort,170,170,WVDE enrollment and graduation,primary
+Concord,schools.html,1,5,5,Bluefield Mercer,Graduates,137,137,WVDE enrollment and graduation,primary
+Concord,schools.html,1,5,6,Bluefield Mercer,Graduation rate,80.59%,80.59,WVDE enrollment and graduation,primary
+Concord,schools.html,1,6,2,Montcalm Mercer,All grades 2025–26,272,272,WVDE enrollment and graduation,primary
+Concord,schools.html,1,6,3,Montcalm Mercer,Grades 9–12 2025–26,170,170,WVDE enrollment and graduation,primary
+Concord,schools.html,1,6,4,Montcalm Mercer,2025 cohort,36,36,WVDE enrollment and graduation,primary
+Concord,schools.html,1,6,5,Montcalm Mercer,Graduates,36,36,WVDE enrollment and graduation,primary
+Concord,schools.html,1,6,6,Montcalm Mercer,Graduation rate,100.00%,100,WVDE enrollment and graduation,primary
+Concord,schools.html,1,7,2,PikeView Mercer,All grades 2025–26,607,607,WVDE enrollment and graduation,primary
+Concord,schools.html,1,7,3,PikeView Mercer,Grades 9–12 2025–26,607,607,WVDE enrollment and graduation,primary
+Concord,schools.html,1,7,4,PikeView Mercer,2025 cohort,149,149,WVDE enrollment and graduation,primary
+Concord,schools.html,1,7,5,PikeView Mercer,Graduates,139,139,WVDE enrollment and graduation,primary
+Concord,schools.html,1,7,6,PikeView Mercer,Graduation rate,93.29%,93.29,WVDE enrollment and graduation,primary
+Concord,schools.html,1,8,2,Princeton Senior Mercer,All grades 2025–26,911,911,WVDE enrollment and graduation,primary
+Concord,schools.html,1,8,3,Princeton Senior Mercer,Grades 9–12 2025–26,911,911,WVDE enrollment and graduation,primary
+Concord,schools.html,1,8,4,Princeton Senior Mercer,2025 cohort,238,238,WVDE enrollment and graduation,primary
+Concord,schools.html,1,8,5,Princeton Senior Mercer,Graduates,217,217,WVDE enrollment and graduation,primary
+Concord,schools.html,1,8,6,Princeton Senior Mercer,Graduation rate,91.18%,91.18,WVDE enrollment and graduation,primary
+Concord,schools.html,1,9,2,James Monroe Monroe,All grades 2025–26,453,453,WVDE enrollment and graduation,primary
+Concord,schools.html,1,9,3,James Monroe Monroe,Grades 9–12 2025–26,453,453,WVDE enrollment and graduation,primary
+Concord,schools.html,1,9,4,James Monroe Monroe,2025 cohort,101,101,WVDE enrollment and graduation,primary
+Concord,schools.html,1,9,5,James Monroe Monroe,Graduates,97,97,WVDE enrollment and graduation,primary
+Concord,schools.html,1,9,6,James Monroe Monroe,Graduation rate,96.04%,96.04,WVDE enrollment and graduation,primary
+Concord,schools.html,1,10,2,Summers County Comprehensive Summers,All grades 2025–26,561,561,WVDE enrollment and graduation,primary
+Concord,schools.html,1,10,3,Summers County Comprehensive Summers,Grades 9–12 2025–26,336,336,WVDE enrollment and graduation,primary
+Concord,schools.html,1,10,4,Summers County Comprehensive Summers,2025 cohort,95,95,WVDE enrollment and graduation,primary
+Concord,schools.html,1,10,5,Summers County Comprehensive Summers,Graduates,94,94,WVDE enrollment and graduation,primary
+Concord,schools.html,1,10,6,Summers County Comprehensive Summers,Graduation rate,98.95%,98.95,WVDE enrollment and graduation,primary
+Concord,schools.html,2,1,2,Greenbrier East Greenbrier,2023,52.6%,52.6,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,1,3,Greenbrier East Greenbrier,2024,49.5%,49.5,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,1,4,Greenbrier East Greenbrier,2025,53.9%,53.9,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,1,5,Greenbrier East Greenbrier,2025 gap vs. WV,'+6.9 pp,6.9,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,2,2,Greenbrier West Greenbrier,2023,38.7%,38.7,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,2,3,Greenbrier West Greenbrier,2024,40.9%,40.9,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,2,4,Greenbrier West Greenbrier,2025,49.4%,49.4,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,2,5,Greenbrier West Greenbrier,2025 gap vs. WV,'+2.4 pp,2.4,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,3,2,Mount View McDowell,2023,35.6%,35.6,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,3,3,Mount View McDowell,2024,27.1%,27.1,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,3,4,Mount View McDowell,2025,26.6%,26.6,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,3,5,Mount View McDowell,2025 gap vs. WV,−20.4 pp,-20.4,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,4,2,River View McDowell,2023,40.2%,40.2,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,4,3,River View McDowell,2024,37.3%,37.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,4,4,River View McDowell,2025,31.3%,31.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,4,5,River View McDowell,2025 gap vs. WV,−15.7 pp,-15.7,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,5,2,Bluefield Mercer,2023,35.4%,35.4,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,5,3,Bluefield Mercer,2024,39.8%,39.8,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,5,4,Bluefield Mercer,2025,37.6%,37.6,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,5,5,Bluefield Mercer,2025 gap vs. WV,−9.4 pp,-9.4,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,6,2,Montcalm Mercer,2023,29.0%,29.0,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,6,3,Montcalm Mercer,2024,18.9%,18.9,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,6,4,Montcalm Mercer,2025,37.8%,37.8,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,6,5,Montcalm Mercer,2025 gap vs. WV,−9.2 pp,-9.2,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,7,2,PikeView Mercer,2023,43.8%,43.8,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,7,3,PikeView Mercer,2024,47.3%,47.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,7,4,PikeView Mercer,2025,42.8%,42.8,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,7,5,PikeView Mercer,2025 gap vs. WV,−4.2 pp,-4.2,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,8,2,Princeton Senior Mercer,2023,53.2%,53.2,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,8,3,Princeton Senior Mercer,2024,41.3%,41.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,8,4,Princeton Senior Mercer,2025,47.7%,47.7,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,8,5,Princeton Senior Mercer,2025 gap vs. WV,'+0.7 pp,0.7,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,9,2,James Monroe Monroe,2023,46.2%,46.2,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,9,3,James Monroe Monroe,2024,51.9%,51.9,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,9,4,James Monroe Monroe,2025,54.3%,54.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,9,5,James Monroe Monroe,2025 gap vs. WV,'+7.3 pp,7.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,10,2,Summers County Comprehensive Summers,2023,31.0%,31.0,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,10,3,Summers County Comprehensive Summers,2024,38.1%,38.1,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,10,4,Summers County Comprehensive Summers,2025,46.7%,46.7,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,10,5,Summers County Comprehensive Summers,2025 gap vs. WV,−0.3 pp,-0.3,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,11,2,West Virginia,2023,47.4%,47.4,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,11,3,West Virginia,2024,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,2,11,4,West Virginia,2025,47.0%,47.0,WVHEPC summer/fall snapshots,primary
+Concord,schools.html,3,1,2,Greenbrier East Greenbrier,Enrollment,"1,014",1014,Federal CRDC 2023–24,primary
+Concord,schools.html,3,1,3,Greenbrier East Greenbrier,Counselor FTE,4,4,Federal CRDC 2023–24,primary
+Concord,schools.html,3,1,4,Greenbrier East Greenbrier,Students per FTE,253.50,253.50,Federal CRDC 2023–24,primary
+Concord,schools.html,3,2,2,Greenbrier West Greenbrier,Enrollment,383,383,Federal CRDC 2023–24,primary
+Concord,schools.html,3,2,3,Greenbrier West Greenbrier,Counselor FTE,2,2,Federal CRDC 2023–24,primary
+Concord,schools.html,3,2,4,Greenbrier West Greenbrier,Students per FTE,191.50,191.50,Federal CRDC 2023–24,primary
+Concord,schools.html,3,3,2,Mount View McDowell,Enrollment,552,552,Federal CRDC 2023–24,primary
+Concord,schools.html,3,3,3,Mount View McDowell,Counselor FTE,3,3,Federal CRDC 2023–24,primary
+Concord,schools.html,3,3,4,Mount View McDowell,Students per FTE,184.00,184.00,Federal CRDC 2023–24,primary
+Concord,schools.html,3,4,2,River View McDowell,Enrollment,397,397,Federal CRDC 2023–24,primary
+Concord,schools.html,3,4,3,River View McDowell,Counselor FTE,2,2,Federal CRDC 2023–24,primary
+Concord,schools.html,3,4,4,River View McDowell,Students per FTE,198.50,198.50,Federal CRDC 2023–24,primary
+Concord,schools.html,3,5,2,Bluefield Mercer,Enrollment,638,638,Federal CRDC 2023–24,primary
+Concord,schools.html,3,5,3,Bluefield Mercer,Counselor FTE,2,2,Federal CRDC 2023–24,primary
+Concord,schools.html,3,5,4,Bluefield Mercer,Students per FTE,319.00,319.00,Federal CRDC 2023–24,primary
+Concord,schools.html,3,6,2,Montcalm Mercer,Enrollment,282,282,Federal CRDC 2023–24,primary
+Concord,schools.html,3,6,3,Montcalm Mercer,Counselor FTE,1,1,Federal CRDC 2023–24,primary
+Concord,schools.html,3,6,4,Montcalm Mercer,Students per FTE,282.00,282.00,Federal CRDC 2023–24,primary
+Concord,schools.html,3,7,2,PikeView Mercer,Enrollment,613,613,Federal CRDC 2023–24,primary
+Concord,schools.html,3,7,3,PikeView Mercer,Counselor FTE,2,2,Federal CRDC 2023–24,primary
+Concord,schools.html,3,7,4,PikeView Mercer,Students per FTE,306.50,306.50,Federal CRDC 2023–24,primary
+Concord,schools.html,3,8,2,Princeton Senior Mercer,Enrollment,970,970,Federal CRDC 2023–24,primary
+Concord,schools.html,3,8,3,Princeton Senior Mercer,Counselor FTE,3,3,Federal CRDC 2023–24,primary
+Concord,schools.html,3,8,4,Princeton Senior Mercer,Students per FTE,323.33,323.33,Federal CRDC 2023–24,primary
+Concord,schools.html,3,9,2,James Monroe Monroe,Enrollment,473,473,Federal CRDC 2023–24,primary
+Concord,schools.html,3,9,3,James Monroe Monroe,Counselor FTE,1,1,Federal CRDC 2023–24,primary
+Concord,schools.html,3,9,4,James Monroe Monroe,Students per FTE,473.00,473.00,Federal CRDC 2023–24,primary
+Concord,schools.html,3,10,2,Summers County Comprehensive Summers,Enrollment,669,669,Federal CRDC 2023–24,primary
+Concord,schools.html,3,10,3,Summers County Comprehensive Summers,Counselor FTE,2,2,Federal CRDC 2023–24,primary
+Concord,schools.html,3,10,4,Summers County Comprehensive Summers,Students per FTE,334.50,334.50,Federal CRDC 2023–24,primary
+Concord,source-access.html,1,1,3,Greenbrier East,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,1,4,Greenbrier East,Enrollment,997,997,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,1,5,Greenbrier East,NCES ID,NCES 540039000230 ↗,540039000230,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,2,3,Greenbrier West,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,2,4,Greenbrier West,Enrollment,350,350,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,2,5,Greenbrier West,NCES ID,NCES 540039000232 ↗,540039000232,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,3,3,Mount View,Grades,6–12,"6, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,3,4,Mount View,Enrollment,521,521,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,3,5,Mount View,NCES ID,NCES 540081001246 ↗,540081001246,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,4,3,River View,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,4,4,River View,Enrollment,405,405,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,4,5,River View,NCES ID,NCES 540081001477 ↗,540081001477,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,5,3,Bluefield,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,5,4,Bluefield,Enrollment,618,618,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,5,5,Bluefield,NCES ID,NCES 540084000674 ↗,540084000674,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,6,3,Montcalm,Grades,7–12,"7, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,6,4,Montcalm,Enrollment,269,269,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,6,5,Montcalm,NCES ID,NCES 540084000697 ↗,540084000697,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,7,3,PikeView,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,7,4,PikeView,Enrollment,629,629,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,7,5,PikeView,NCES ID,NCES 540084000741 ↗,540084000741,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,8,3,Princeton Senior,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,8,4,Princeton Senior,Enrollment,925,925,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,8,5,Princeton Senior,NCES ID,NCES 540084000701 ↗,540084000701,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,9,3,James Monroe,Grades,9–12,"9, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,9,4,James Monroe,Enrollment,460,460,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,9,5,James Monroe,NCES ID,NCES 540096000768 ↗,540096000768,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,10,3,Summers County Comprehensive,Grades,6–12,"6, 12",NCES 2024–25 grade range with enrollment,primary
+Concord,source-access.html,1,10,4,Summers County Comprehensive,Enrollment,627,627,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,1,10,5,Summers County Comprehensive,NCES ID,NCES 540135001603 ↗,540135001603,NCES CCD 2024–25 school file,primary
+Concord,source-access.html,2,1,2,Greenbrier East,Reported counselors,4,4,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+Concord,source-access.html,2,2,2,Greenbrier West,Reported counselors,2,2,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+Concord,source-access.html,2,2,4,Greenbrier West,References,"Greenbrier West · staff directory, p. 1 ↗ · Greenbrier West · staff directory, p. 2 ↗",,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,3,2,Mount View,Reported counselors,2,2,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+Concord,source-access.html,2,3,3,Mount View,What to verify,Two listings in the 2026–27 guide. Request the grades 9–12 share.,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,3,4,Mount View,References,"McDowell County Schools · 2026–27 course guide (PDF), p. 17 ↗",,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,4,2,River View,Reported counselors,2,2,"Headcount from local school file, confirm with district. Obtain a dated record before citation.",provisional
+Concord,source-access.html,2,4,3,River View,What to verify,Two listings in the 2026–27 guide. Confirm assigned FTE.,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,4,4,River View,References,"McDowell County Schools · 2026–27 course guide (PDF), p. 17 ↗",,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,6,3,Montcalm,What to verify,A counselor is listed. Confirm grades 9–12 coverage.,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,7,4,PikeView,References,"PikeView · school news, p. 54 ↗",,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,9,4,James Monroe,References,"James Monroe · staff directory ↗ · Monroe County Schools · Title III contacts (PDF), p. 2 ↗",,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,2,10,4,Summers County Comprehensive,References,"Summers County Comprehensive · staff directory, p. 2 ↗",,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,3,1,2,P047A220586,Fiscal year,2025,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,3,1,3,P047A220586,Funded places,60,60,"Local award list, confirm against current notice",local
+Concord,source-access.html,3,1,4,P047A220586,Annual award,"$309,455",309455,USAspending transaction for corresponding year,primary
+Concord,source-access.html,3,1,5,P047A220586,Record or follow-up,USAspending · Concord award P047A220586 ↗,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,3,2,2,P047A220587,Fiscal year,2025,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,3,2,3,P047A220587,Funded places,90,90,"Local award list, confirm against current notice",local
+Concord,source-access.html,3,2,4,P047A220587,Annual award,"$483,978",483978,USAspending transaction for corresponding year,primary
+Concord,source-access.html,3,2,5,P047A220587,Record or follow-up,USAspending · Concord award P047A220587 ↗,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,4,1,2,U.S. Education Department · Regular Upward Bound,What to check,Use the 84.047A competition record for current documents and amendments.,,Context or narrative. No numeric claim certified.,context
+Concord,source-access.html,4,1,3,U.S. Education Department · Regular Upward Bound,Related resource,Simpler.Grants.gov · FY 2027 regular UB opportunity ↗,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,1,1,3,Concord program area and annual service description,How to check it,Five counties and 150 students across the program.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,1,4,3,2025 public participant counts and annual awards (local record),How to check it,"Page 31 lists 60 and 90 participants and $309,455 and $483,978 annual awards, respectively. Verify current counts and allocations with the g",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,1,5,3,2024 public award list (local record),How to check it,Page 21 provides the prior-year comparison.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,1,8,3,County descriptions for both awards,How to check it,Secondary cross-check. Find each P047A award ID in the grant list.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,2,2,3,ED · FY 2027 UB notice · p. 5 (PDF),How to check it,Page 5. Each additional project must serve a different area or different schools.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,2,3,3,ED · FY 2027 UB notice · p. 15 (PDF),How to check it,Page 15. Need carries 24 points and Objectives carry 9.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,2,4,3,ED · FY 2027 UB notice · p. 20 (PDF),How to check it,"Page 20. Submit before 11:59:59 p.m. Eastern time on February 1, 2027.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,2,5,3,ED · FY 2027 UB notice · p. 25 (PDF),How to check it,Page 25 and footnote 5. Check which years apply.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,2,6,3,ED · School roster and project totals,How to check it,"Profile items 1, 4, 5 and 6. Verify ZIP codes and proposed counts by award.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,3,1,3,"WV district estimates, 2024",How to check it,"State code 54. Sum the child counts first, then divide. Each district appears once.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,3,2,3,SAIPE district file definitions,How to check it,Use the 5–17 population and the related children in families in poverty.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,3,3,3,NIH HDPulse · Median family income by county,How to check it,"2020–24, both sexes and all races. Select median family income.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,3,4,3,ACS B19113 median family income,How to check it,2020–24 estimates in 2024 dollars. Use the original B19113 link for margins of error.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,3,7,3,"WV district estimates, 2025",How to check it,2025. Use both counts to calculate the comparison rate for ages 5–17.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,3,8,3,Families below poverty,How to check it,"ACS 2020–24. All families, all races and both sexes. Compare the number and percentage of families in poverty.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,1,3,"Greenbrier income, education and digital access",How to check it,"2020–24 household median, adult attainment, computer and broadband. Use the indicated vintage.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,2,3,"McDowell income, education and digital access",How to check it,"2020–24 household median, adult attainment, computer and broadband. Use the indicated vintage.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,3,3,"Mercer income, education and digital access",How to check it,"2020–24 household median, adult attainment, computer and broadband. Use the indicated vintage.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,4,3,"Monroe income, education and digital access",How to check it,"2020–24 household median, adult attainment, computer and broadband. Use the indicated vintage.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,5,3,"Summers income, education and digital access",How to check it,"2020–24 household median, adult attainment, computer and broadband. Use the indicated vintage.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,6,3,"West Virginia income, education and digital access",How to check it,"2020–24 household median, adult attainment, computer and broadband. Use the indicated vintage.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,7,3,Median household income,How to check it,ACS 2020–24. Select all households and 2024 dollars. Compare with median family income separately.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,8,3,Adults with a high school diploma or higher,How to check it,ACS 2020–24. Use the 2024 column of the five-year series for adults age 25 and older.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,9,3,Adults with a bachelor’s degree or higher,How to check it,ACS 2020–24. Use the 2024 column of the five-year series for adults age 25 and older.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,4,10,3,United States benchmarks,How to check it,"ACS 2020–24. Match the five-year period for income, adult education and digital access.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,5,1,3,WVDE ZoomWV · annual dropout summary,How to check it,2024–25. Select the county table and All. The page does not report each high school.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,5,2,3,WVDE ZoomWV · graduation summary,How to check it,"2024–25. Choose one district, then use the four-year school table and All.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,1,2,"Classes of 2023, 2024 and 2025",Publisher,WVHEPC P-20 Explorer,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,2,3,WVHEPC · 2019–23 college-going booklet (PDF),How to check it,Original 2024 booklet. Use its rounded benchmarks only within that release.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,3,3,P-20 statewide series,How to check it,Page 5 reports 47.4% for 2023 and 47.0% for 2024.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,4,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 47",How to check it,Booklet page 47. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,5,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 49",How to check it,Booklet page 49. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,6,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 121",How to check it,Booklet page 121. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,7,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 123",How to check it,Booklet page 123. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,8,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 125",How to check it,Booklet page 125. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,9,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 127",How to check it,Booklet page 127. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,10,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 129",How to check it,Booklet page 129. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,11,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 131",How to check it,Booklet page 131. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,12,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 147",How to check it,Booklet page 147. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,6,13,3,"WVHEPC · 2019–23 college-going booklet (PDF), p. 189",How to check it,Booklet page 189. Classes of 2019–23.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,7,2,3,Counselor FTE by position,How to check it,"2024–25, page 1. High school and combined are separate categories.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,7,3,3,Students per counselor FTE,How to check it,"2024–25, page 2. Districtwide enrollment and total counselor FTE.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,7,4,3,Professional recommendation,How to check it,250 students per counselor. Use as guidance only.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,7,9,3,"McDowell County Schools · 2026–27 course guide (PDF), p. 17",How to check it,Two listings in the 2026–27 guide. Request the grades 9–12 share.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,7,10,3,"McDowell County Schools · 2026–27 course guide (PDF), p. 17",How to check it,Two listings in the 2026–27 guide. Confirm assigned FTE.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,7,12,3,Montcalm · staff records (local),How to check it,A counselor is listed. Confirm grades 9–12 coverage.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,1,3,Greenbrier East enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540039000230.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,2,3,Greenbrier West enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540039000232.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,3,3,Mount View enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540081001246.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,4,3,River View enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540081001477.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,5,3,Bluefield enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540084000674.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,6,3,Montcalm enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540084000697.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,7,3,PikeView enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540084000741.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,8,3,Princeton Senior enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540084000701.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,9,3,James Monroe enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540096000768.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,8,10,3,Summers County Comprehensive enrollment and directory record,How to check it,2024–25 enrollment. The live profile updates each year. NCES 540135001603.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,10,1,3,ED · Six required performance objectives,How to check it,"Profile page 2. Check enrollment, registration and deferral definitions.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,10,2,3,ED · Rigorous study and degree definitions,How to check it,Profile page 3. Verify the qualifying route and award type.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,10,5,3,"eCFR · 34 CFR Part 645, Upward Bound",How to check it,34 CFR Part 645. See §§ 645.31 and 645.32.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,12,1,3,WVDE · 2025–26 attendance (CSV),How to check,"Filter by district and school code, select Totals and read Attendance_Rate. For West Virginia use 999-999 with a blank school type.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,12,4,3,WVDE · 2025–26 counselors and ratios (XLSX),How to check,"Sheet 1 lists positions. Sheet 2 reports district enrollment, counselor FTE and students per FTE. The district totals include all grades.",,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,12,7,3,ED Data Express · chronic absence files,How to check,Use the 2022–23 download and the all-student group. School count and district rate have different units.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,13,1,3,WVDE · 2025–26 enrollment and school composition (XLSX),How to check,Use the district and school codes. Compare total headcount with the sum of grades 9 through 12.,,Context or narrative. No numeric claim certified.,context
+Concord,sources.html,13,2,3,WVDE · 2025 four-year graduation (XLSX),How to check,"Select 2025 Cohort 4-Year for the adjusted cohort, graduates and rate.",,Context or narrative. No numeric claim certified.,context

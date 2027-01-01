@@ -63,7 +63,7 @@ const sourceTitles = {
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000697": "NCES · Montcalm · 540084000697",
   "https://www.boe.merc.k12.wv.us/o/mhs/staff/?page_no=1": "Montcalm · staff directory",
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000741": "NCES · PikeView · 540084000741",
-  "https://www.boe.merc.k12.wv.us/o/phs/live-feed/?page_no=54": "PikeView · school news, p. 54",
+  "https://www.boe.merc.k12.wv.us/o/phs/live-feed/?page_no=54": "PikeView · rolling news feed, p. 54",
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?DistrictID=5400840&ID=540084000701&SchoolPageNum=2&Search=1": "NCES · Princeton Senior · 540084000701",
   "https://www.boe.merc.k12.wv.us/o/princetonsh": "Princeton Senior · school office",
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540096000768": "NCES · James Monroe · 540096000768",
@@ -254,7 +254,7 @@ async function showFile() {
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file + '?v=20270101-review4');
+    const response = await fetch('data/' + file + '?v=20270101-review5');
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;

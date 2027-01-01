@@ -1,5 +1,10 @@
 # Change log
 
+## 2027-01-01 · Director review
+
+- Restored ten school names and ten archived enrollment figures. Linked the school-specific NCES records and qualified the PikeView staffing source.
+- Checked enrollment against the 2024–25 NCES file and linked the original dataset. See the [audit report and logs](_audit/2027-01-01/README.md).
+
 ## 2027-01-01
 
 ### School and district verification
