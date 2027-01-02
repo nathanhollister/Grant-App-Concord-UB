@@ -1,0 +1,5 @@
+# Keep repository records outside the published grant site.
+exclude:
+  - CHANGELOG.md
+  - README.md
+  - _audit

@@ -34,7 +34,7 @@
     const sections = Array.from(document.querySelectorAll('main > section:not(#downloads)')).map(node => {
       const section = node.querySelector('h2').textContent;
       const rows = Array.from(node.querySelectorAll('tbody tr')).map(row => ({
-        row, text: [section, row.innerText, ...Array.from(row.querySelectorAll('a'), a=>a.hostname)].join(' ').toLowerCase()
+        row, text: [section, row.innerText, ...Array.from(row.querySelectorAll('a'), a=>[a.hostname, a.title].join(" "))].join(' ').toLowerCase()
       }));
       return {node,rows};
     }).filter(s=>s.rows.length);

@@ -1,5 +1,12 @@
 # Change log
 
+## 2027-01-01 · School college-going reports and source verification
+
+- Checked all 30 Summer/Fall rates for 10 target schools against both county and combined WVHEPC exports for 2023–25. All matched. The West Virginia benchmarks were 47.4%, 47.0% and 47.0%, respectively.
+- Added [individual school summaries](data/college-going/) and annual county and state PDF links to Schools, Need, the source catalogue, CSV downloads and previews. The summaries are planning aids. Use the WVHEPC reports for citations.
+- Linked Bluefield’s two grade-band contacts, Princeton Senior’s partial roster and PikeView’s guidance resources. Retired the moving PikeView news link. Greenbrier West’s two listings are provisional. The McDowell guide confirms two contacts apiece at Mount View and River View. Obtain current grades 9–12 counselor FTE from each school.
+- Removed public links to this log. Pages excludes it from the public site.
+
 ## 2027-01-01 · Director review
 
 - Restored ten school names and ten archived enrollment figures. Linked the school-specific NCES records and qualified the PikeView staffing source.

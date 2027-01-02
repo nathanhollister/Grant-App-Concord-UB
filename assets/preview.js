@@ -1,5 +1,37 @@
 'use strict';
 const sourceTitles = {
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Greenbrier": "WVHEPC · Greenbrier County school rates, class of 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Greenbrier": "WVHEPC · Greenbrier County school rates, class of 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Greenbrier": "WVHEPC · Greenbrier County school rates, class of 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Mcdowell": "WVHEPC · McDowell County school rates, class of 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Mcdowell": "WVHEPC · McDowell County school rates, class of 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Mcdowell": "WVHEPC · McDowell County school rates, class of 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Mercer": "WVHEPC · Mercer County school rates, class of 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Mercer": "WVHEPC · Mercer County school rates, class of 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Mercer": "WVHEPC · Mercer County school rates, class of 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Monroe": "WVHEPC · Monroe County school rates, class of 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Monroe": "WVHEPC · Monroe County school rates, class of 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Monroe": "WVHEPC · Monroe County school rates, class of 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Summers": "WVHEPC · Summers County school rates, class of 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Summers": "WVHEPC · Summers County school rates, class of 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Summers": "WVHEPC · Summers County school rates, class of 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2023&District%20Name=Greenbrier,Mcdowell,Mercer,Monroe,Summers": "WVHEPC · Five Concord counties, class of 2023 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2024&District%20Name=Greenbrier,Mcdowell,Mercer,Monroe,Summers": "WVHEPC · Five Concord counties, class of 2024 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Snapshot.pdf?:showVizHome=no&Grad%20Year%20%28copy%29=2025&District%20Name=Greenbrier,Mcdowell,Mercer,Monroe,Summers": "WVHEPC · Five Concord counties, class of 2025 (PDF)",
+  "https://public.tableau.com/views/College-GoingRateofWVPublicHighSchoolGraduates/Methodology.pdf?:showVizHome=no": "WVHEPC · College-going methodology (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/greenbrier-east.pdf": "Greenbrier East · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/greenbrier-west.pdf": "Greenbrier West · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/mount-view.pdf": "Mount View · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/river-view.pdf": "River View · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/bluefield.pdf": "Bluefield · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/montcalm.pdf": "Montcalm · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/pikeview.pdf": "PikeView · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/princeton-senior.pdf": "Princeton Senior · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/james-monroe.pdf": "James Monroe · 2023–25 college-going summary (PDF)",
+  "https://nathanhollister.github.io/Grant-App-Concord-UB/data/college-going/summers-county-comprehensive.pdf": "Summers County Comprehensive · 2023–25 college-going summary (PDF)",
+  "https://www.boe.merc.k12.wv.us/o/bhs/page/counselor-s-corner": "Bluefield High · Counselor’s Corner",
+  "https://www.boe.merc.k12.wv.us/o/phs/page/guidance": "PikeView High · guidance resources",
+  "https://www.boe.merc.k12.wv.us/o/princetonsh/page/counseling-office": "Princeton Senior · counseling office",
   "https://wveis.k12.wv.us/essa/data/2026/essa_data_a.csv": "WVDE · 2025–26 attendance (CSV)",
   "https://wveis.k12.wv.us/essa/data/2025/essa_data_a.csv": "WVDE · 2024–25 attendance (CSV)",
   "https://wveis.k12.wv.us/essa/dashboard.html": "WVDE · Balanced Scorecard",
@@ -63,9 +95,7 @@ const sourceTitles = {
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000697": "NCES · Montcalm · 540084000697",
   "https://www.boe.merc.k12.wv.us/o/mhs/staff/?page_no=1": "Montcalm · staff directory",
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540084000741": "NCES · PikeView · 540084000741",
-  "https://www.boe.merc.k12.wv.us/o/phs/live-feed/?page_no=54": "PikeView · rolling news feed, p. 54",
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?DistrictID=5400840&ID=540084000701&SchoolPageNum=2&Search=1": "NCES · Princeton Senior · 540084000701",
-  "https://www.boe.merc.k12.wv.us/o/princetonsh": "Princeton Senior · school office",
   "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=540096000768": "NCES · James Monroe · 540096000768",
   "https://boe.monroe.k12.wv.us/o/jms/staff/": "James Monroe · staff directory",
   "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2987/Mcs/f0cfc58e-db07-4357-9049-cdc215f8fa41/Title-III-Contact-Information.pdf?disposition=inline#page=2": "Monroe County Schools · Title III contacts (PDF), p. 2",
@@ -254,7 +284,7 @@ async function showFile() {
   view.replaceChildren();
   info.textContent = 'Loading ' + file + '…';
   try {
-    const response = await fetch('data/' + file + '?v=20270101-review5');
+    const response = await fetch('data/' + file + '?v=20270101-reports');
     if (!response.ok) throw new Error('File unavailable');
     const [head, ...rows] = parseCSV(await response.text());
     if (version !== loadVersion) return;

@@ -1,6 +1,14 @@
 # Concord grant site audit
 
-**January 1, 2027 · Pending director review.** The corrections are staged on a separate branch. No live pages changed during this audit.
+**January 1, 2027 · Follow-up after the director review.** The initial corrections were merged. The original audit below records the earlier state of the site.
+
+Checked all 30 Summer/Fall rates for 10 target schools against both county and combined WVHEPC exports for 2023–25. All matched. The West Virginia benchmarks were 47.4%, 47.0% and 47.0%, respectively. See the [school comparison](../../data/school-comparison.csv) and the [source register](../../data/source-register.csv).
+
+Linked Bluefield’s two grade-band contacts, Princeton Senior’s partial roster and PikeView’s guidance resources. Retired the moving PikeView news link. Greenbrier West’s two listings are provisional. The McDowell guide confirms two contacts apiece at Mount View and River View. Obtain current grades 9–12 counselor FTE from each school.
+
+Enrollment totals, grades 9–12 enrollment, 2025 four-year cohorts and graduates, graduation rates, 2024–25 and 2025–26 attendance, and published district counselor ratios matched the WVDE source files used for comparison. These checks do not verify current school staffing or participant outcomes.
+
+## Original audit
 
 [Audited main revision](https://github.com/nathanhollister/Grant-App-Concord-UB/tree/cbc6bb7fd50164de971c9ad66d9f151c924c6e35) · [Review the proposed changes](https://github.com/nathanhollister/Grant-App-Concord-UB/compare/main...review/grant-audit-2027-01-01) · [Public site](https://nathanhollister.github.io/Grant-App-Concord-UB/)
 
