@@ -1,5 +1,10 @@
 # Change log
 
+## 2027-01-01 · Compact grant home page
+
+- Match the WVU Tech layout across the grant sites. Keep submission tasks in a scrolling panel beside the comparison table, with annual funding in a second tab.
+- Track each Concord award separately in the browser. Retain the five-county comparison, official deadline and Mercer assignment warning.
+
 ## 2027-01-01 · School college-going reports and source verification
 
 - Checked all 30 Summer/Fall rates for 10 target schools against both county and combined WVHEPC exports for 2023–25. All matched. The West Virginia benchmarks were 47.4%, 47.0% and 47.0%, respectively.
