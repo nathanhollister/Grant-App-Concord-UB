@@ -3,4 +3,31 @@ exclude:
   - CHANGELOG.md
   - README.md
   - _audit
-  - data
+  # Match files inside data only. A bare data entry also hides data.html.
+  - 'data/**'
+  - data/acs-2020-2024.csv
+  - data/award-reference.csv
+  - data/college-going/bluefield.pdf
+  - data/college-going/greenbrier-east.pdf
+  - data/college-going/greenbrier-west.pdf
+  - data/college-going/james-monroe.pdf
+  - data/college-going/montcalm.pdf
+  - data/college-going/mount-view.pdf
+  - data/college-going/pikeview.pdf
+  - data/college-going/princeton-senior.pdf
+  - data/college-going/river-view.pdf
+  - data/college-going/summers-county-comprehensive.pdf
+  - data/college-going-2019-2023.csv
+  - data/college-going-2023-2025.csv
+  - data/county-need.csv
+  - data/district-outcomes.csv
+  - data/district-verification.csv
+  - data/objective-data-template.csv
+  - data/saipe-2024-wv.csv
+  - data/saipe-2025-wv.csv
+  - data/school-comparison.csv
+  - data/school-need.csv
+  - data/school-verification.csv
+  - data/sd24-wv.txt
+  - data/sd25-wv.txt
+  - data/source-register.csv
