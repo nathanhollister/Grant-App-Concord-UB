@@ -3,3 +3,4 @@ exclude:
   - CHANGELOG.md
   - README.md
   - _audit
+  - data

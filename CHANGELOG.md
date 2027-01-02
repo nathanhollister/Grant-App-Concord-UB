@@ -1,5 +1,12 @@
 # Change log
 
+## 2027-01-01 · Publisher links and table previews
+
+- Direct source links to publisher reports, dashboards, directories and datasets. External references open in a new tab.
+- Keep research previews and earlier table bookmarks. Each preview lists its publisher links where available and identifies planning tables that need program evidence.
+- Exclude the data directory from GitHub Pages. Keep the supporting records in the repository for review and remove site-hosted file downloads.
+- Retain the verification cautions. Check the reference year, school and geographic filters when a live report opens.
+
 ## 2027-01-01 · Compact grant home page
 
 - Match the WVU Tech layout across the grant sites. Keep submission tasks in a scrolling panel beside the comparison table, with annual funding in a second tab.
